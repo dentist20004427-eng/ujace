@@ -1,0 +1,1181 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>운정에이스치과</title>
+<meta name="description" content="파주 운정 운정에이스치과. 대학병원 과장 출신의 구강악안면외과 치과 전문의가 임플란트, 사랑니 발치, 턱관절 치료를 직접 진료합니다. 수요일 20:30 야간진료(오전 휴진), 토요일 점심시간 없이 14:00까지. 031-945-7528">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&family=Noto+Sans+KR:wght@400;500;700;800&display=swap">
+<style>
+:root{
+--ivory:#f4f9fe;--ivory2:#e6f1fb;--paper:#ffffff;
+--navy:#0b5cb8;--navy2:#0a4d9c;--navy9:#082f5f;
+--gold:#4fb6f5;--gold2:#1279cf;--goldt:#e2f1fd;
+--line:#d5e4f2;--line2:#e7f0f9;
+--ink:#10284a;--ink2:#3d5573;--ink3:#7a8ca3;
+--sky:#2b86c5;--red:#c0392b;
+--serif:"Nanum Myeongjo",Georgia,serif;
+--sans:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+--wrap:1240px;--hd:78px
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--hd) + 16px)}
+body{font-family:var(--sans);color:var(--ink);background:var(--ivory);font-size:15px;line-height:1.7;letter-spacing:-.01em;word-break:keep-all;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+ul,ol{list-style:none}
+img{display:block;max-width:100%}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 32px}
+.serif{font-family:var(--serif)}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold2);font-weight:700}
+.eyebrow::before{content:"";width:22px;height:1px;background:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;padding:0 26px;font-size:15px;font-weight:700;border:1px solid var(--navy);transition:.2s}
+.btn.p{background:var(--navy);color:#fff}
+.btn.p:hover{background:var(--navy2)}
+.btn.o:hover{background:var(--navy);color:#fff}
+.btn.g{background:var(--gold);border-color:var(--gold);color:#fff}
+.btn .ar{font-size:18px;line-height:1}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* ===== header ===== */
+#hd{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+#hd .wrap{display:flex;align-items:center;gap:18px;height:var(--hd);max-width:1400px}
+#hd .logo{display:block;flex:none}
+#hd .logo svg{width:158px;height:40px;display:block}
+.status{display:inline-flex;align-items:center;gap:7px;height:30px;padding:0 13px;border:1px solid var(--line);border-radius:999px;background:var(--paper);font-size:12.5px;font-weight:700;color:var(--ink2);white-space:nowrap}
+.status i{width:8px;height:8px;border-radius:50%;background:#9aa5ae;flex:none}
+.status.on i{background:#2fa66a;box-shadow:0 0 0 4px rgba(47,166,106,.15)}
+.status.lunch i{background:var(--gold)}
+#gnb{display:flex;margin-left:auto;height:100%}
+#gnb>li{position:relative;display:flex;align-items:center}
+#gnb>li>a{display:flex;align-items:center;gap:4px;height:100%;padding:0 14px;font-size:15.5px;font-weight:700;color:var(--ink);white-space:nowrap}
+#gnb>li>a .cv{font-size:10px;color:var(--ink3);transform:translateY(1px)}
+#gnb>li.on>a,#gnb>li:hover>a{color:var(--gold2)}
+#gnb>li>ul{position:absolute;top:100%;left:50%;transform:translate(-50%,8px);min-width:190px;background:var(--paper);border:1px solid var(--line);border-top:2px solid var(--navy);padding:10px 0;box-shadow:0 24px 50px -24px rgba(11,92,184,.3);opacity:0;visibility:hidden;transition:.18s}
+#gnb>li:hover>ul,#gnb>li:focus-within>ul{opacity:1;visibility:visible;transform:translate(-50%,0)}
+#gnb>li>ul a{display:block;padding:8px 22px;font-size:14px;color:var(--ink2);white-space:nowrap}
+#gnb>li>ul a:hover,#gnb>li>ul a.on{color:var(--navy);background:var(--goldt);font-weight:700}
+#hd .rsv{flex:none;height:44px;padding:0 20px;font-size:14px}
+#hd .tel{flex:none;font-size:13px;font-weight:700;color:var(--ink2);display:flex;flex-direction:column;line-height:1.25;text-align:right}
+#hd .tel b{font-size:16px;color:var(--navy);letter-spacing:0}
+.mbtn{display:none;width:44px;height:44px;margin-left:auto;position:relative;flex:none}
+.status b,.status em{font:inherit;font-style:normal}
+.mbtn span,.mbtn::before,.mbtn::after{content:"";position:absolute;left:10px;right:10px;height:2px;background:var(--navy);transition:.2s}
+.mbtn::before{top:14px}.mbtn span{top:21px}.mbtn::after{top:28px}
+/* drawer */
+#drawer{position:fixed;inset:0;z-index:80;background:var(--navy9);color:#fff;transform:translateX(100%);transition:.3s;overflow:auto;padding:22px 26px 60px}
+#drawer.open{transform:none}
+#drawer .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+#drawer .x{font-size:30px;width:44px;height:44px;color:#fff}
+#drawer details{border-bottom:1px solid rgba(255,255,255,.12)}
+#drawer summary{list-style:none;padding:16px 4px;font-family:var(--serif);font-size:20px;font-weight:700;display:flex;justify-content:space-between}
+#drawer summary::-webkit-details-marker{display:none}
+#drawer summary::after{content:"+";color:var(--gold)}
+#drawer details[open] summary::after{content:"−"}
+#drawer details a{display:block;padding:8px 14px;font-size:15px;color:rgba(255,255,255,.78)}
+#drawer details ul{padding-bottom:12px}
+#drawer .dc{margin-top:26px;display:grid;gap:10px}
+#drawer .dc a{height:50px}
+
+/* ===== sub page ===== */
+.phero{background:var(--navy9);color:#fff;position:relative;overflow:hidden}
+.phero::after{content:"";position:absolute;right:-120px;top:-160px;width:520px;height:520px;border-radius:50%;border:1px solid rgba(79,182,245,.25);box-shadow:0 0 0 70px rgba(79,182,245,.04),0 0 0 140px rgba(79,182,245,.03)}
+.phero .wrap{position:relative;z-index:1;padding-top:46px;padding-bottom:58px}
+.bc{display:flex;gap:8px;font-size:13px;color:rgba(255,255,255,.55);margin-bottom:34px}
+.bc a:hover{color:#fff}
+.bc span+span::before,.bc a+span::before{content:"›";margin-right:8px}
+.phero .eyebrow{color:var(--gold)}
+.phero h1{font-family:var(--serif);font-size:52px;font-weight:800;letter-spacing:-.03em;line-height:1.2;margin:14px 0 12px}
+.phero p{font-size:17px;color:rgba(255,255,255,.75)}
+.subnav{display:none}
+.sub-body{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:60px;padding-top:64px;padding-bottom:110px;align-items:start}
+.side{position:sticky;top:calc(var(--hd) + 24px);display:grid;gap:16px;max-height:calc(100vh - var(--hd) - 40px);overflow-y:auto;scrollbar-width:thin;overscroll-behavior:contain}
+.side .cs{background:var(--navy);color:#fff;padding:28px 26px}
+.side .cs h4{font-family:var(--serif);font-size:20px;margin-bottom:6px}
+.side .cs p{font-size:13.5px;color:rgba(255,255,255,.7);margin-bottom:18px}
+.side .cs .btn{width:100%;height:48px;font-size:14.5px}
+.side .cs .btn+.btn{margin-top:8px}
+.side .cs .btn.o{border-color:rgba(255,255,255,.4);color:#fff}
+.side .cs .btn.o:hover{background:rgba(255,255,255,.08)}
+.side .cs .tl{display:block;font-size:26px;font-weight:800;letter-spacing:0;margin:18px 0 0;color:var(--gold)}
+.side .sib{background:var(--paper);border:1px solid var(--line)}
+.side .sib h5{font-size:13px;letter-spacing:.12em;color:var(--gold2);padding:16px 20px 10px;border-bottom:1px solid var(--line2)}
+.side .sib a{display:flex;justify-content:space-between;padding:9px 20px;font-size:14.5px;color:var(--ink2);border-bottom:1px solid var(--line2)}
+.side .sib a:last-child{border-bottom:0}
+.side .sib a.on{color:var(--navy);font-weight:800;background:var(--goldt)}
+.side .sib a.on::after{content:"●";font-size:8px;color:var(--gold);align-self:center}
+.side .hrs{background:var(--paper);border:1px solid var(--line);padding:18px 20px;font-size:13.5px}
+.side .hrs h5{font-size:13px;letter-spacing:.12em;color:var(--gold2);margin-bottom:8px}
+.side .hrs li{display:flex;justify-content:space-between;padding:4px 0;color:var(--ink2)}
+.side .hrs li.today{color:var(--navy);font-weight:800}
+
+/* ===== article content (fragments) ===== */
+.art{min-width:0}
+.art>*:first-child{margin-top:0}
+.vis{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);background:var(--paper);border:1px solid var(--line);align-items:stretch;min-height:300px}
+.vis .t{padding:44px 40px;display:flex;flex-direction:column;justify-content:center}
+.vis h3{font-family:var(--serif);font-size:30px;font-weight:800;line-height:1.35;letter-spacing:-.03em;margin-bottom:16px}
+.vis p{font-size:14.5px;color:var(--ink2);line-height:1.8}
+.vis .who{margin-top:22px;align-self:flex-start;border-left:3px solid var(--gold);background:var(--goldt);padding:7px 14px;font-size:13px;font-weight:700;color:var(--navy)}
+.vis figure{min-height:260px}
+.vis figure img{width:100%;height:100%;object-fit:cover}
+.vis figure.pt{position:relative;background:#ddd7de;min-height:400px}
+.vis figure.pt img{position:absolute;inset:0;object-fit:contain}
+.sec{margin-top:84px}
+.sec>h3{font-family:var(--serif);font-size:28px;font-weight:800;letter-spacing:-.03em;line-height:1.35;margin-bottom:18px;padding-bottom:16px;position:relative;border-bottom:1px solid var(--line)}
+.sec>h3::after{content:"";position:absolute;left:0;bottom:-1px;width:48px;height:2px;background:var(--gold)}
+.lead{font-size:15.5px;color:var(--ink2);margin-bottom:8px;line-height:1.8}
+.intro{font-size:15.5px;color:var(--ink2);line-height:1.9;border-left:3px solid var(--gold);padding:4px 0 4px 22px}
+.intro b{color:var(--ink)}
+.dot li{position:relative;padding-left:16px;font-size:14.5px;color:var(--ink2);margin-bottom:6px}
+.dot li::before{content:"";position:absolute;left:2px;top:.75em;width:5px;height:5px;border-radius:50%;background:var(--gold)}
+.grp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:28px}
+.grp>div{background:var(--paper);border:1px solid var(--line);padding:24px 26px 16px}
+.grp h4{font-size:16.5px;font-weight:800;margin-bottom:12px;color:var(--navy)}
+.tg{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.04em;color:var(--gold2);border:1px solid var(--gold);padding:1px 9px;margin-bottom:8px;background:var(--paper)}
+.cap{font-size:12.5px;color:var(--ink3);text-align:center;margin-top:10px}
+.note{margin-top:14px}
+.note li{font-size:13.5px;color:var(--ink3);margin-bottom:3px}
+.lv3{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:28px}
+.lv3.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.lv3.c2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.lv3>*{background:var(--paper);padding:26px 20px;text-align:center}
+.lv3 b{display:block;font-family:var(--serif);font-size:18px;margin:4px 0 8px}
+.lv3 p{font-size:13.5px;color:var(--ink2)}
+.types{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.types li{background:var(--paper);border:1px solid var(--line);padding:26px 20px;text-align:center}
+.types svg{width:100%;max-width:220px;margin:0 auto 14px;background:#fff}
+.types b{display:block;font-family:var(--serif);font-size:18px;margin-bottom:8px}
+.types p{font-size:13.5px;color:var(--ink2);text-align:left}
+.media{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;margin-top:28px}
+.media .ph{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.media .ph img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.media h4{font-family:var(--serif);font-size:21px;font-weight:800;margin-bottom:12px}
+.media p{font-size:14.5px;color:var(--ink2);margin-bottom:12px}
+.dr{display:grid;grid-template-columns:270px minmax(0,1fr);gap:44px;align-items:start;margin-top:28px;background:var(--paper);border:1px solid var(--line);padding:36px}
+.dr img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:top;background:#d2ccd8}
+.dr .nm{font-size:15px;color:var(--ink2);margin-bottom:16px}
+.dr .nm b{font-family:var(--serif);font-size:30px;color:var(--ink);margin-right:10px}
+.dr h5{font-size:13px;letter-spacing:.1em;margin:20px 0 8px;color:var(--gold2)}
+.dr .dot li{font-size:14px;margin-bottom:4px}
+.dr .say{margin-top:22px;border-top:1px solid var(--line);padding-top:18px;font-size:14.5px;color:var(--ink2)}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:28px;counter-reset:st}
+.steps>li{background:var(--paper);border:1px solid var(--line);border-top:2px solid var(--navy);padding:22px 16px 18px;text-align:left}
+.steps b{display:block;font-family:var(--serif);font-size:17.5px;margin:4px 0 10px}
+.steps .dot li{font-size:13px;margin-bottom:3px}
+.care{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.care>div{background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--navy);padding:22px 22px 14px}
+.care>div.w{border-top-color:var(--red);background:#fff9f6}
+.care h4{font-size:16px;font-weight:800;margin-bottom:12px}
+.care>div.w h4{color:var(--red)}
+.care>div.w .dot li::before{background:var(--red)}
+.faq{border-top:1px solid var(--navy);margin-top:20px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:19px 44px 19px 40px;position:relative;font-weight:700;font-size:15.5px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:"Q";position:absolute;left:8px;top:15px;font-family:var(--serif);color:var(--gold);font-weight:800;font-size:21px}
+.faq summary::after{content:"+";position:absolute;right:12px;top:13px;font-size:24px;color:var(--ink3);font-weight:300}
+.faq details[open] summary::after{content:"−"}
+.faq .a{position:relative;background:var(--paper);padding:18px 22px 18px 40px;font-size:14.5px;color:var(--ink2);border-top:1px dashed var(--line)}
+.faq .a::before{content:"A";position:absolute;left:12px;top:14px;font-family:var(--serif);font-weight:800;font-size:19px;color:var(--navy)}
+.cols2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}
+.card{background:var(--paper);border:1px solid var(--line);padding:26px 26px 18px;transition:.2s}
+.card:hover{border-color:var(--gold)}
+.card h4{font-family:var(--serif);font-size:19px;font-weight:800;margin-bottom:8px;line-height:1.4}
+.card p{font-size:14px;color:var(--ink2);margin-bottom:10px}
+.quote{text-align:center;font-family:var(--serif);font-size:26px;font-weight:800;color:var(--navy);padding:40px 24px;background:var(--paper);border:1px solid var(--line);margin-top:28px;line-height:1.55}
+.quote small{display:block;font-family:var(--sans);font-size:14px;font-weight:400;color:var(--ink3);margin-top:10px}
+.promise{margin-top:24px;border-top:1px solid var(--navy)}
+.promise li{display:flex;gap:20px;align-items:center;padding:18px 10px;border-bottom:1px solid var(--line);font-size:16px}
+.promise .n{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--gold);color:var(--gold2);display:grid;place-items:center;font-family:var(--serif);font-weight:800;font-size:16px}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 20px;margin-top:28px}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.gal h4{font-family:var(--serif);font-size:19px;font-weight:800;margin:14px 0 6px}
+.gal p{font-size:14px;color:var(--ink2)}
+.tbl{width:100%;border-collapse:collapse;margin-top:22px;border-top:2px solid var(--navy);background:var(--paper)}
+.tbl th,.tbl td{border-bottom:1px solid var(--line);padding:15px 18px;font-size:15px;text-align:left}
+.tbl th{background:var(--ivory2);width:30%;font-weight:700}
+.tbl tr.ng th,.tbl tr.ng td{color:var(--gold2);font-weight:700}
+.bigmap{border:1px solid var(--line);margin-top:22px;background:#fff}
+.bigmap svg{width:100%;height:auto;display:block}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.btnrow a{display:inline-flex;align-items:center;gap:6px;padding:11px 22px;font-size:14px;font-weight:700;border:1px solid var(--navy);color:var(--navy);background:var(--paper)}
+.btnrow a:hover{background:var(--navy);color:#fff}
+.btnrow a.p{background:var(--navy);color:#fff}
+.btnrow a.nv{background:#03c75a;border-color:#03c75a;color:#fff}
+.board{width:100%;border-collapse:collapse;border-top:2px solid var(--navy);background:var(--paper)}
+.board th,.board td{border-bottom:1px solid var(--line);padding:16px 12px;font-size:14.5px;text-align:center}
+.board th{background:var(--ivory2);font-weight:700}
+.board td.t{text-align:left}
+.board details summary{cursor:pointer;list-style:none;font-weight:700}
+.board details summary::-webkit-details-marker{display:none}
+.board details p{margin-top:12px;font-weight:400;color:var(--ink2);line-height:1.8;background:var(--ivory2);padding:14px 16px}
+.cmpw{overflow-x:auto;margin-top:22px}
+.cmp{width:100%;min-width:560px;border-collapse:collapse;border-top:2px solid var(--navy);background:var(--paper)}
+.cmp th,.cmp td{border-bottom:1px solid var(--line);padding:14px 12px;font-size:14px;text-align:center;vertical-align:middle;line-height:1.6}
+.cmp thead th{background:var(--navy);color:#fff;font-weight:700;font-size:14.5px}
+.cmp thead th:first-child{background:var(--navy2)}
+.cmp tbody th{font-weight:700;background:var(--ivory2);white-space:nowrap;width:16%}
+.chk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 28px;margin-top:22px;padding:26px 30px;border:1px solid var(--line);background:var(--paper)}
+.chk label{display:flex;gap:10px;align-items:flex-start;font-size:15px;cursor:pointer}
+.chk input{flex:none;width:18px;height:18px;margin-top:4px;accent-color:var(--navy)}
+.chk input:checked+span{color:var(--navy);font-weight:700}
+.feenav{margin-top:22px}
+.feenav a{padding:8px 16px;font-size:13.5px}
+.feegrp{margin-top:48px;scroll-margin-top:calc(var(--hd) + 20px)}
+.feegrp h4{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:22px;font-weight:800;margin-bottom:12px}
+.feegrp h4::before{content:"";width:4px;height:20px;background:var(--gold)}
+.feegrp h4.sub{font-size:17px;margin-top:26px}
+.feegrp h4.sub::before{height:15px;background:var(--navy)}
+.fee{width:100%;border-collapse:collapse;border-top:2px solid var(--navy);table-layout:fixed;background:var(--paper)}
+.fee col.c1{width:44%}.fee col.c2{width:18%}
+.fee th,.fee td{border-bottom:1px solid var(--line);padding:13px 14px;font-size:14.5px;text-align:left;vertical-align:middle;line-height:1.55}
+.fee thead th{background:var(--ivory2);font-weight:700;font-size:14px}
+.fee thead th:nth-child(2),.fee td.p{text-align:right}
+.fee td.p{font-weight:800;color:var(--navy);white-space:nowrap}
+.fee td.n{color:var(--ink3);font-size:13.5px}
+.fee small{display:block;color:var(--ink3);font-size:12px;margin-top:2px}
+
+/* ===== CTA + footer ===== */
+.cta{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.cta::before{content:"";position:absolute;left:-140px;bottom:-220px;width:520px;height:520px;border-radius:50%;border:1px solid rgba(79,182,245,.3)}
+.cta .wrap{position:relative;display:flex;align-items:center;justify-content:space-between;gap:40px;padding-top:72px;padding-bottom:72px}
+.cta h2{font-family:var(--serif);font-size:34px;font-weight:800;line-height:1.4;letter-spacing:-.03em}
+.cta p{color:rgba(255,255,255,.7);margin-top:10px}
+.cta .act{display:flex;flex-direction:column;gap:10px;flex:none;min-width:260px}
+.cta .act .tl{font-size:30px;font-weight:800;color:var(--gold);text-align:center;letter-spacing:0}
+#ft{background:var(--navy9);color:rgba(255,255,255,.6);font-size:13.5px;padding:60px 0 120px}
+#ft .top{display:grid;grid-template-columns:1.1fr 2fr;gap:60px;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,.1)}
+#ft .nm{font-family:var(--serif);font-size:24px;font-weight:800;color:#fff;margin-bottom:12px}
+#ft .nm small{display:block;font-family:var(--sans);font-size:12px;letter-spacing:.18em;color:var(--gold);font-weight:700;margin-top:4px}
+#ft .tl{font-size:24px;color:#fff;font-weight:800;margin-top:14px;letter-spacing:0}
+#smap{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px}
+#smap h5{color:#fff;font-size:14px;margin-bottom:10px}
+#smap a{display:block;padding:3px 0}
+#smap a:hover{color:#fff}
+#ft .info{padding-top:26px;line-height:1.9}
+#ft .info span+span::before{content:"|";margin:0 10px;color:rgba(255,255,255,.25)}
+#ft .info span{display:inline-block;white-space:nowrap}
+/* floating */
+.float{position:fixed;right:24px;bottom:24px;z-index:40;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.float .call{display:flex;align-items:center;gap:12px;background:var(--gold);color:#fff;padding:10px 22px 10px 12px;border-radius:999px;box-shadow:0 14px 30px -12px rgba(0,0,0,.4)}
+.float .call i{width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.2);display:grid;place-items:center;font-style:normal;font-size:17px}
+.float .call small{display:block;font-size:11px;opacity:.85}
+.float .call b{font-size:18px;letter-spacing:0}
+.float .nv{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);color:var(--ink);padding:10px 18px;border-radius:999px;font-size:13.5px;font-weight:700;box-shadow:0 10px 24px -14px rgba(0,0,0,.35)}
+.float .nv b{display:grid;place-items:center;width:22px;height:22px;background:#03c75a;color:#fff;font-size:12px;border-radius:4px}
+.mbar{display:none}
+
+@media(max-width:1440px){#gnb>li>a{padding:0 8px;font-size:15px}}
+@media(max-width:1280px){
+#hd .tel{display:none}
+#gnb>li>a{padding:0 13px;font-size:15px}
+}
+@media(max-width:1100px){
+#gnb,#hd .rsv{display:none}
+.mbtn{display:block}
+.sub-body{grid-template-columns:1fr;gap:0;padding-top:28px}
+.side{display:none}
+.subnav{display:flex;gap:8px;overflow-x:auto;margin-bottom:30px;padding-bottom:4px}
+.subnav a{flex:none;padding:8px 16px;border:1px solid var(--line);background:var(--paper);font-size:14px;color:var(--ink2);border-radius:999px}
+.subnav a.on{background:var(--navy);border-color:var(--navy);color:#fff;font-weight:700}
+.float{display:none}
+.mbar{display:grid;grid-template-columns:repeat(3,1fr);position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--paper);border-top:1px solid var(--line)}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:6px;height:56px;font-size:14px;font-weight:700}
+.mbar a{background:#03c75a;color:#fff}
+.mbar a+a{border-left:1px solid rgba(255,255,255,.4)}
+.mbar a.c{background:#03c75a;color:#fff}
+#ft{padding-bottom:90px}
+#ft .top{grid-template-columns:1fr;gap:30px}
+}
+@media(max-width:767px){
+body{font-size:14.5px}
+.wrap{padding:0 20px}
+#hd .logo svg{width:130px;height:33px}
+:root{--hd:64px}
+.status{height:26px;padding:0 10px;font-size:11.5px;min-width:0}.status em{display:none}#hd nav{display:none}#hd .wrap{gap:12px}
+.phero .wrap{padding-top:28px;padding-bottom:40px}
+.bc{margin-bottom:22px}
+.phero h1{font-size:34px}
+.phero p{font-size:15px}
+.vis{grid-template-columns:1fr}
+.vis .t{padding:28px 22px}
+.vis h3{font-size:24px}
+.vis figure{order:-1;min-height:200px}.vis figure.pt{min-height:360px}
+.sec{margin-top:60px}
+.sec>h3{font-size:23px}
+.grp,.cols2,.care,.gal,.media,.types{grid-template-columns:1fr}
+.lv3,.lv3.c3,.lv3.c2{grid-template-columns:1fr}
+.steps{grid-template-columns:1fr 1fr}
+.dr{grid-template-columns:1fr;padding:24px 20px;gap:22px}
+.dr img{max-width:240px}
+.quote{font-size:20px;padding:28px 18px}
+.promise li{font-size:14.5px;gap:14px;padding:14px 4px}
+.promise .n{width:36px;height:36px;font-size:14px}
+.tbl th,.tbl td{padding:12px 10px;font-size:14px}
+.tbl th{width:34%}
+.board th:nth-child(3),.board td:nth-child(3){display:none}
+.cmp{min-width:0;table-layout:fixed}
+.cmp th,.cmp td{padding:10px 5px;font-size:12.5px}
+.cmp thead th{font-size:13px}
+.cmp tbody th{width:19%;white-space:normal}
+.chk{grid-template-columns:1fr;padding:18px}
+.fee col.c1{width:46%}.fee col.c2{width:24%}
+.fee th,.fee td{padding:10px 6px;font-size:13px}
+.fee td.n{font-size:12px}
+.feegrp h4{font-size:19px}
+.cta .wrap{flex-direction:column;align-items:flex-start;padding-top:50px;padding-bottom:50px}
+.cta h2{font-size:25px}
+.cta .act{width:100%}
+#smap{grid-template-columns:1fr 1fr}
+#ft .info span{display:block}
+#ft .info span+span::before{display:none}
+}
+
+a.card{display:block}
+.card .more{display:inline-block;font-size:13.5px;font-weight:700;color:var(--gold2);margin-top:2px}
+
+/* ===== home ===== */
+.sh{text-align:center;max-width:780px;margin:0 auto 56px}
+.sh h2{font-family:var(--serif);font-size:42px;font-weight:800;line-height:1.32;letter-spacing:-.035em;margin-top:14px}
+.sh p{color:var(--ink2);margin-top:14px;font-size:16px}
+.sh.l{text-align:left;margin-left:0}
+.hero{position:relative;overflow:hidden;padding:64px 0 96px}
+.hero::before{content:"";position:absolute;right:-180px;top:-220px;width:760px;height:760px;border-radius:50%;border:1px solid var(--line);box-shadow:0 0 0 90px rgba(79,182,245,.04),0 0 0 180px rgba(79,182,245,.03)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:70px;align-items:center}
+.hero .top{display:flex;justify-content:space-between;font-size:11.5px;letter-spacing:.16em;color:var(--ink3);border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:26px;text-transform:uppercase}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:30px}
+.chip{display:inline-flex;align-items:center;gap:7px;height:31px;padding:0 14px;border:1px solid var(--line);background:var(--paper);font-size:12.5px;font-weight:700;color:var(--ink2);border-radius:999px}
+.chip::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold)}
+.hero h1{font-family:var(--serif);font-size:66px;font-weight:800;line-height:1.2;letter-spacing:-.045em}
+.hero h1 em{display:block;font-style:normal;font-weight:400;color:var(--gold2)}
+.hero .lede{font-size:18.5px;font-weight:700;margin-top:28px;line-height:1.7}
+.hero .sm{font-size:15px;color:var(--ink2);margin-top:12px}
+.hero .go{display:flex;gap:10px;margin-top:34px;flex-wrap:wrap}
+.ql{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+.ql a{font-size:13.5px;padding:7px 15px;border:1px solid var(--line);background:var(--paper);border-radius:999px;color:var(--ink2)}
+.ql a:hover{border-color:var(--gold);color:var(--navy)}
+.now{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:44px;border-top:1px solid var(--navy)}
+.now>div{padding:16px 6px 0}
+.now>div+div{border-left:1px solid var(--line);padding-left:20px}
+.now small{display:block;font-size:12px;color:var(--ink3);letter-spacing:.06em}
+.now b{font-family:var(--serif);font-size:25px;font-weight:800;letter-spacing:-.02em}
+.pic{position:relative;isolation:isolate;margin:0 26px 0 30px}
+.pic::before{content:"";position:absolute;inset:-22px -22px 22px 22px;border:1px solid var(--gold);z-index:-1}
+.pic .fr{background:#d2ccd8;aspect-ratio:4/5;overflow:hidden}
+.pic .fr img{width:100%;height:100%;object-fit:cover;object-position:top}
+.pic .lab{position:absolute;left:-30px;bottom:36px;background:var(--navy);color:#fff;padding:18px 26px}
+.pic .lab small{display:block;font-size:12px;color:var(--gold);letter-spacing:.06em}
+.pic .lab b{font-family:var(--serif);font-size:23px}
+.kp{padding:110px 0;background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.kp .g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.kp .it{border:1px solid var(--line);background:var(--ivory);padding:36px 32px 32px}
+.kp .n{font-family:var(--serif);color:var(--gold2);font-size:15px;font-weight:700}
+.kp svg{width:46px;height:46px;margin:20px 0 22px;color:var(--navy)}
+.kp h3{font-family:var(--serif);font-size:23px;font-weight:800;margin-bottom:12px;line-height:1.4}
+.kp p{font-size:14.5px;color:var(--ink2)}
+.rows{padding:120px 0}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:74px;align-items:center}
+.row+.row{margin-top:100px}
+.row:nth-child(even) .im{order:2}
+.row .im{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--ivory2)}
+.row .im img{width:100%;height:100%;object-fit:cover}
+.row .n{font-family:var(--serif);color:var(--gold2);font-weight:700}
+.row .en{font-family:Georgia,serif;font-style:italic;font-size:22px;color:var(--ink3);margin-top:8px}
+.row h3{font-family:var(--serif);font-size:36px;font-weight:800;margin:2px 0 18px;line-height:1.32;letter-spacing:-.03em}
+.row p{color:var(--ink2);font-size:15.5px}
+.row .dot{margin-top:18px}
+.row .more{display:inline-flex;gap:8px;margin-top:26px;font-weight:700;border-bottom:1px solid var(--navy);padding-bottom:4px}
+.row .more:hover{color:var(--gold2);border-color:var(--gold)}
+.tgrid{padding:110px 0;background:var(--ivory2)}
+.tgrid .g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.tc{display:block;background:var(--paper);border:1px solid var(--line);transition:.2s}
+.tc:hover{border-color:var(--gold);transform:translateY(-3px)}
+.tc .im{aspect-ratio:16/10;overflow:hidden;background:var(--ivory2)}
+.tc .im img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.tc:hover .im img{transform:scale(1.04)}
+.tc .b{padding:22px 24px 26px}
+.tc small{font-size:11.5px;letter-spacing:.14em;color:var(--gold2);font-weight:700}
+.tc h3{font-family:var(--serif);font-size:21px;font-weight:800;margin:6px 0}
+.tc p{font-size:14px;color:var(--ink2)}
+.drs{background:var(--navy9);color:#fff;padding:120px 0;position:relative;overflow:hidden}
+.drs::after{content:"";position:absolute;right:-200px;bottom:-260px;width:700px;height:700px;border-radius:50%;border:1px solid rgba(79,182,245,.25)}
+.drs .wrap{position:relative;z-index:1;display:grid;grid-template-columns:400px minmax(0,1fr);gap:80px;align-items:center}
+.drs .pf{position:relative;isolation:isolate}
+.drs .pf::before{content:"";position:absolute;inset:20px -20px -20px 20px;border:1px solid var(--gold);z-index:-1}
+.drs .pf img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:top;background:#d2ccd8}
+.drs h2{font-family:var(--serif);font-size:42px;font-weight:800;line-height:1.3;margin:14px 0 20px;letter-spacing:-.03em}
+.drs h2 small{display:block;font-size:19px;font-weight:400;color:var(--gold);margin-bottom:6px}
+.drs .say{font-size:16px;color:rgba(255,255,255,.78);border-left:2px solid var(--gold);padding-left:18px}
+.drs .cv{display:grid;grid-template-columns:1fr 1fr;gap:6px 30px;margin-top:30px}
+.drs .cv li{position:relative;padding-left:16px;font-size:14px;color:rgba(255,255,255,.78)}
+.drs .cv li::before{content:"";position:absolute;left:0;top:.7em;width:6px;height:1px;background:var(--gold)}
+.drs .fld{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.drs .fld span{border:1px solid rgba(255,255,255,.25);padding:5px 14px;font-size:13px;border-radius:999px}
+.drs .btn{margin-top:34px;border-color:var(--gold);color:#fff}
+.drs .btn:hover{background:var(--gold)}
+.stats{background:var(--goldt);padding:64px 0;border-bottom:1px solid var(--line)}
+.stats .g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.stats .g>div{text-align:center;padding:6px 18px}
+.stats .g>div+div{border-left:1px solid #c6dcf2}
+.stats b{display:block;font-family:var(--serif);font-size:44px;font-weight:800;color:var(--navy);line-height:1.2}
+.stats span{font-size:14px;color:var(--ink2)}
+.jr{padding:120px 0}
+.jr ol{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--navy)}
+.jr li{position:relative;padding:32px 24px 0}
+.jr li+li{border-left:1px solid var(--line)}
+.jr li::before{content:"";position:absolute;top:-6px;left:24px;width:11px;height:11px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 5px var(--ivory)}
+.jr small{font-size:12px;letter-spacing:.14em;color:var(--gold2);font-weight:700}
+.jr h3{font-family:var(--serif);font-size:21px;font-weight:800;margin:8px 0 10px}
+.jr p{font-size:14px;color:var(--ink2)}
+.sym{padding:120px 0;background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sym .box{display:grid;grid-template-columns:330px minmax(0,1fr);gap:40px;align-items:start}
+.sym [role=tablist]{display:flex;flex-direction:column;border-top:1px solid var(--navy)}
+.sym [role=tab]{display:flex;justify-content:space-between;align-items:center;text-align:left;padding:15px 18px;border-bottom:1px solid var(--line);font-size:15.5px;font-weight:700;color:var(--ink2)}
+.sym [role=tab]::after{content:"→";color:var(--ink3);font-weight:400}
+.sym [role=tab]:hover{background:var(--ivory)}
+.sym [role=tab][aria-selected=true]{background:var(--navy);color:#fff}
+.sym [role=tab][aria-selected=true]::after{color:var(--gold)}
+.pn{background:var(--ivory);border:1px solid var(--line);padding:44px 46px;min-height:100%}
+.pn .q{font-family:var(--serif);font-size:25px;font-weight:800;line-height:1.55;color:var(--navy)}
+.pn .q::before{content:"“";display:block;font-size:56px;line-height:.6;color:var(--gold);margin-bottom:6px}
+.pn>p{margin-top:16px;color:var(--ink2);font-size:15.5px}
+.pn .qa{margin-top:24px;border-top:1px dashed var(--line);padding-top:20px}
+.pn .qa b{display:block;margin-bottom:4px}
+.pn .qa b::before{content:"Q. ";color:var(--gold2);font-family:var(--serif)}
+.pn .qa p{font-size:14.5px;color:var(--ink2)}
+.pn .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:28px}
+.pn .meta span{font-size:12.5px;padding:5px 12px;border:1px solid var(--line);background:var(--paper);color:var(--ink2)}
+.pn .meta .btn{margin-left:auto;height:46px;font-size:14px}
+.scx{background:var(--navy);color:#fff;padding:110px 0}
+.scx .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:70px;align-items:start}
+.scx h2{font-family:var(--serif);font-size:40px;font-weight:800;line-height:1.32;margin:14px 0 18px}
+.scx .wrap>div>p{color:rgba(255,255,255,.72)}
+.scx .eyebrow{color:var(--gold)}
+#selfcheck{display:grid;gap:8px}
+#selfcheck label{display:flex;gap:12px;align-items:center;padding:14px 18px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.14);cursor:pointer;font-size:15px;transition:.15s}
+#selfcheck label:hover{background:rgba(255,255,255,.09)}
+#selfcheck input{width:18px;height:18px;accent-color:var(--gold);flex:none}
+#selfcheck label:has(input:checked){border-color:var(--gold);background:rgba(79,182,245,.16)}
+.res{margin-top:10px;padding:20px 22px;background:var(--paper);color:var(--ink);font-size:14.5px;border-left:4px solid var(--gold)}
+.res b{display:block;font-family:var(--serif);font-size:18px;margin-bottom:4px}
+.res.lv3{border-left-color:var(--red)}
+.scx .note2{font-size:12.5px;color:rgba(255,255,255,.5);margin-top:16px}
+.col{padding:120px 0}
+.col .hd{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:40px;gap:20px}
+.col .hd .sh{margin:0}
+.col .g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.cc{border:1px solid var(--line);background:var(--paper);padding:32px 30px;min-height:240px;display:flex;flex-direction:column}
+.cc small{font-size:11.5px;letter-spacing:.14em;color:var(--gold2);font-weight:700}
+.cc h3{font-family:var(--serif);font-size:21px;font-weight:800;margin:10px 0 10px;line-height:1.45}
+.cc p{font-size:14px;color:var(--ink2)}
+.cc .soon{margin-top:auto;padding-top:18px;font-size:13px;color:var(--ink3);border-top:1px solid var(--line2)}
+.daily{padding:120px 0;background:var(--ivory2)}
+.dl{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-bottom:70px}
+.dl a{background:var(--paper);border:1px solid var(--line);padding:24px 20px;transition:.2s}
+.dl a:hover{border-color:var(--gold)}
+.dl b{display:block;font-family:var(--serif);font-size:19px;font-weight:800;margin-bottom:6px}
+.dl span{font-size:13px;color:var(--ink2);line-height:1.6;display:block}
+.hl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.bx{background:var(--paper);border:1px solid var(--line);padding:40px 42px}
+.bx h3{font-family:var(--serif);font-size:28px;font-weight:800;margin:10px 0 20px}
+.bx .hr li{display:flex;justify-content:space-between;padding:12px 14px;border-bottom:1px solid var(--line2);font-size:15px}
+.bx .hr li b{font-weight:700}
+.bx .hr li.today{background:var(--goldt);color:var(--navy);font-weight:800}
+.bx .hr li.today b::after{content:"오늘";margin-left:8px;font-size:11px;background:var(--navy);color:#fff;padding:1px 7px;vertical-align:2px}
+.bx .addr{font-size:18px;font-weight:700;line-height:1.6}
+.bx .lm{margin-top:14px}
+.bx .btnrow{margin-top:24px}
+/* popups */
+.pops{position:fixed;inset:0;z-index:90;background:rgba(8,47,95,.55);display:flex;align-items:center;justify-content:center;padding:20px;overflow:auto}
+.pops[hidden],.pop[hidden]{display:none}
+.pops .in{display:flex;gap:16px;flex-wrap:wrap;justify-content:center}
+.pop{width:380px;max-width:100%;background:var(--paper);box-shadow:0 30px 70px -20px rgba(0,0,0,.5)}
+.pop-body{display:block;padding:32px 30px 26px}
+.pop h3{font-family:var(--serif);font-size:25px;font-weight:800;margin-bottom:16px}
+.pop table{width:100%;border-collapse:collapse;border-top:2px solid var(--navy)}
+.pop th,.pop td{border-bottom:1px solid var(--line);padding:9px 6px;font-size:14px;text-align:left}
+.pop th{width:72px}
+.pop tr.ng th,.pop tr.ng td{color:var(--gold2);font-weight:700}
+.pop .note{font-size:12.5px;color:var(--ink3);margin-top:10px}
+.pop .tel{font-size:24px;font-weight:800;color:var(--navy);margin-top:12px}
+.pop .bd{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--gold2);border:1px solid var(--gold);padding:2px 10px;margin-bottom:12px}
+.pop .date{font-family:var(--serif);font-size:56px;font-weight:800;color:var(--navy);line-height:1.1}
+.pop .day{color:var(--ink2);margin-top:4px}
+.pop hr{border:0;border-top:1px solid var(--line);margin:18px 0}
+.pop .hol{display:flex;gap:18px;align-items:center;background:rgba(79,182,245,.1);border-left:4px solid var(--gold);padding:14px 16px;margin-bottom:24px}
+.pop .hol[hidden]{display:none}
+.pop .hol .date{font-size:40px;flex:none}
+.pop .hol .bd{margin-bottom:6px}
+.pop .hol p{font-size:14px;line-height:1.6;color:var(--ink2)}
+.pop .hol b{color:var(--navy)}
+.pop .hrs{display:block}
+.pop-foot{display:flex;justify-content:space-between;background:var(--navy);color:#fff;font-size:13px}
+.pop-foot button{padding:13px 18px;color:#fff}
+@media(max-width:1100px){
+.hero .wrap,.drs .wrap,.scx .wrap,.sym .box{grid-template-columns:1fr;gap:50px}
+.pic{max-width:440px}
+.drs .pf{max-width:360px}
+.jr ol{grid-template-columns:1fr 1fr 1fr}
+.dl{grid-template-columns:repeat(3,minmax(0,1fr))}
+.sym [role=tablist]{flex-direction:row;overflow-x:auto;border-top:0;gap:8px}
+.sym [role=tab]{flex:none;border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-size:14px}
+.sym [role=tab]::after{display:none}
+}
+@media(max-width:767px){
+.sh{margin-bottom:36px}
+.sh h2{font-size:29px}
+.sh p{font-size:14.5px}
+.hero{padding:34px 0 64px}
+.hero .top{display:none}
+.hero h1{font-size:42px}
+.hero .lede{font-size:16.5px}
+.hero .go .btn{flex:1;padding:0 12px;font-size:14.5px;height:50px}
+.now small{font-size:11px;letter-spacing:0}
+.now b{font-size:19px}
+.now>div+div{padding-left:12px}
+.pic{margin:10px 18px 0 22px}
+.pic .lab{left:-14px;bottom:20px;padding:12px 18px}
+.pic .lab b{font-size:19px}
+.kp,.rows,.tgrid,.drs,.jr,.sym,.scx,.col,.daily{padding:76px 0}
+.kp .g,.tgrid .g,.col .g,.hl{grid-template-columns:1fr}
+.row{grid-template-columns:1fr;gap:26px}
+.row+.row{margin-top:64px}
+.row:nth-child(even) .im{order:0}
+.row h3{font-size:28px}
+.drs h2{font-size:31px}
+.drs .cv{grid-template-columns:1fr}
+.stats .g{grid-template-columns:1fr 1fr;gap:26px 0}
+.stats .g>div:nth-child(3){border-left:0}
+.stats b{font-size:34px}
+.jr ol{grid-template-columns:1fr;border-top:0;border-left:1px solid var(--navy);margin-left:6px}
+.jr li{padding:0 0 30px 26px}
+.jr li+li{border-left:0}
+.jr li::before{top:4px;left:-6px}
+.pn{padding:30px 24px}
+.pn .q{font-size:20px}
+.pn .meta .btn{margin-left:0;width:100%}
+.scx h2{font-size:29px}
+.col .hd{flex-direction:column;align-items:flex-start}
+.dl{grid-template-columns:1fr 1fr}
+.bx{padding:28px 22px}
+.bx h3{font-size:24px}
+}
+/* ===== 휴대폰 전용 (PC 영향 없음) ===== */
+.mo-only{display:none}
+@media(max-width:767px){
+.pc-only{display:none!important}
+.chips.mo-only{display:flex}
+}
+
+/* ===== blue theme overrides ===== */
+.btn.g,.float .call{background:var(--gold2);border-color:var(--gold2)}
+.btn.g:hover{background:var(--navy2);border-color:var(--navy2)}
+.hero{background:linear-gradient(180deg,#eaf5fe 0%,var(--ivory) 100%)}
+.cta{background:linear-gradient(120deg,var(--navy) 0%,#1a86e0 100%)}
+.cta .act .tl,.side .cs .tl{color:#fff}
+.stats{background:linear-gradient(90deg,#e2f1fd,#eef7ff)}
+.drs,.phero{background:linear-gradient(135deg,#082f5f 0%,#0b4f9e 100%)}
+#drawer,#ft{background:#082f5f}
+.mbar a{background:var(--navy);color:#fff!important}.mbar a:nth-child(2){background:#03c75a}.mbar a.c{background:#1a8ff0}
+
+/* ===== header: all menus on top ===== */
+#hd .tels{display:none}
+.mnav{display:none}
+@media(max-width:1280px){#hd .tel{display:none}#hd .status{display:none}#gnb>li>a{padding:0 9px;font-size:14.5px}}
+@media(max-width:1100px){
+:root{--hd:112px}
+#hd .wrap{height:64px}
+#hd .rsv{display:inline-flex;height:38px;padding:0 14px;font-size:13.5px}
+#hd .tel{display:none}
+#hd .tels{margin-left:auto;display:inline-flex;align-items:center;gap:5px;height:38px;padding:0 12px;border:1px solid var(--navy);color:var(--navy);font-size:13.5px;font-weight:700;flex:none}
+#hd .tels b{font-weight:700}
+.mbtn{margin-left:0}
+#hd nav.mnav{display:block;border-top:1px solid var(--line2);background:#fff}
+.mnav .wrap{display:grid!important;grid-template-columns:repeat(8,auto);justify-content:space-between;height:46px!important;gap:0!important;overflow-x:auto;scrollbar-width:none}
+.mnav a{display:flex;align-items:center;justify-content:center;font-size:14.5px;font-weight:700;color:var(--ink);white-space:nowrap;position:relative}
+.mnav a.on{color:var(--navy)}
+.mnav a.on::after{content:"";position:absolute;left:22%;right:22%;bottom:0;height:3px;background:var(--navy);border-radius:2px}
+}
+@media(max-width:767px){
+:root{--hd:135px}
+#hd .wrap{height:62px;gap:8px}
+#hd .logo svg{width:118px;height:30px}
+#hd .tels b{display:none}
+.mnav .wrap{display:flex!important;flex-wrap:wrap;align-content:center;padding:2px 6px!important;height:72px!important;overflow:visible}
+.mnav a{flex:1 0 24%;height:34px;font-size:14px;letter-spacing:-.04em;padding:0 2px}
+}
+@media(min-width:768px) and (max-width:1100px){#hd .tels span{display:none}}
+
+/* ===== hero slider ===== */
+.hs{position:relative;background:#082f5f;color:#fff;overflow:hidden}
+.hs-track{display:grid}
+.hs-s{grid-area:1/1;position:relative;display:flex;align-items:center;min-height:min(80vh,720px);opacity:0;visibility:hidden;transition:opacity .9s ease,visibility .9s}
+.hs-s.on{opacity:1;visibility:visible}
+.hs-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--op,50% 50%);transform:scale(1.06);transition:transform 7s ease-out}
+.hs-s.on .hs-bg{transform:scale(1)}
+.hs-s::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(6,34,72,.88) 0%,rgba(8,47,95,.66) 42%,rgba(8,47,95,.12) 75%,rgba(8,47,95,0) 100%)}
+.hs-c{position:relative;z-index:2;width:100%;padding-top:80px;padding-bottom:120px}
+.hs-t{max-width:600px}
+.hs-chip{display:inline-flex;align-items:center;gap:8px;height:32px;padding:0 15px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);border-radius:999px;font-size:13px;font-weight:700;backdrop-filter:blur(4px)}
+.hs-chip::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold)}
+.hs-en{display:inline-flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#9fd8ff;font-weight:700}
+.hs-en::before{content:"";width:22px;height:1px;background:#9fd8ff}
+.hs h1,.hs-h{font-family:var(--serif);font-size:60px;font-weight:800;line-height:1.2;letter-spacing:-.045em;margin-top:22px;text-wrap:balance}
+.hs-h{font-size:48px}
+.hs-en2{font-size:24px;letter-spacing:.08em}
+@media(max-width:767px){.hs-en2{font-size:20px;letter-spacing:.04em}.hs-en2::before{width:16px}}
+.hs-big{font-size:1.32em;line-height:1}
+.hs h1 em,.hs-h em{display:block;font-style:normal;color:#8fd3ff}
+.hs .lede{font-size:19px;font-weight:700;margin-top:24px;line-height:1.65}
+.hs .sm{font-size:15px;color:rgba(255,255,255,.78);margin-top:10px}
+.hs .go{display:flex;gap:10px;margin-top:32px;flex-wrap:wrap}
+.hs .btn.p{background:#1a8ff0;border-color:#1a8ff0}
+.hs .btn.p:hover{background:#0b74cf;border-color:#0b74cf}
+.btn.w{border-color:rgba(255,255,255,.6);color:#fff;background:rgba(255,255,255,.08)}
+.btn.w:hover{background:#fff;color:var(--navy)}
+.hs-ui{position:absolute;left:0;right:0;bottom:34px;z-index:3;display:flex;align-items:center;gap:14px}
+.hs-dots{display:flex;gap:8px}
+.hs-dots button{width:44px;height:30px;display:grid;place-items:center}
+.hs-dots i{display:block;width:36px;height:3px;background:rgba(255,255,255,.35);border-radius:2px;overflow:hidden;position:relative}
+.hs-dots [aria-selected=true] i::after{content:"";position:absolute;inset:0;background:#fff;transform-origin:left;animation:hsbar var(--hsd,6s) linear forwards}
+.hs.paused .hs-dots [aria-selected=true] i::after{animation:none;transform:none}
+@keyframes hsbar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.hs-num{font-size:13px;color:rgba(255,255,255,.7);letter-spacing:.06em;margin-left:6px}
+.hs-num b{color:#fff}
+.hs-arr{width:44px;height:44px;border:1px solid rgba(255,255,255,.4);border-radius:50%;color:#fff;font-size:24px;line-height:1;display:grid;place-items:center}
+.hs-arr[data-d="-1"]{margin-left:18px}
+.hs-arr:hover{background:rgba(255,255,255,.15)}
+.hs-pp{font-size:11px;letter-spacing:-2px}
+.hs button:focus-visible{outline:2px solid #8fd3ff;outline-offset:2px}
+.hs-now{background:#fff;border-bottom:1px solid var(--line)}
+.hs-now .wrap{display:grid;grid-template-columns:repeat(3,auto) 1fr;gap:0;align-items:center;padding-top:18px;padding-bottom:18px}
+.hs-now .wrap>div:not(.ql){padding:0 32px 0 0;margin-right:32px;border-right:1px solid var(--line)}
+.hs-now small{display:block;font-size:12px;color:var(--ink3)}
+.hs-now b{font-family:var(--serif);font-size:22px;font-weight:800;white-space:nowrap}
+.hs-now .ql{margin:0;justify-content:flex-end}
+@media(max-width:1100px){.hs-now .wrap{grid-template-columns:repeat(3,minmax(0,1fr))}.hs-now .ql{grid-column:1/-1;justify-content:flex-start;margin-top:14px}.hs-now .wrap>div:nth-child(3){border-right:0;margin-right:0}}
+@media(max-width:767px){
+.hs-s{min-height:600px;align-items:flex-end}
+.hs-bg{object-position:var(--opm,50% 50%)}
+.hs-arr[data-d="-1"]{margin-left:auto}
+.hs-s::before{background:linear-gradient(180deg,rgba(8,47,95,.15) 0%,rgba(8,47,95,.45) 35%,rgba(6,34,72,.92) 72%,rgba(6,34,72,.96) 100%)}
+.hs-c{padding-top:140px;padding-bottom:96px}
+.hs h1{font-size:40px;margin-top:16px}
+.hs-h{font-size:32px;margin-top:14px}
+.hs .lede{font-size:16.5px;margin-top:16px}
+.hs .sm{font-size:14px}
+.hs .go{margin-top:22px}
+.hs .go .btn{flex:1;padding:0 10px;font-size:14px;height:48px}
+.hs-chip{font-size:12px;height:30px;padding:0 12px}
+.hs-ui{bottom:24px;gap:6px}
+.hs-dots{gap:2px}.hs-dots button{width:34px}.hs-dots i{width:28px}
+.hs-num{display:none}
+.hs-arr{width:40px;height:40px}
+.hs-now .wrap{padding-top:14px;padding-bottom:14px}
+.hs-now .wrap>div:not(.ql){padding-right:10px;margin-right:12px}
+.hs-now small{font-size:11px}
+.hs-now b{font-size:18px}
+}
+
+/* ===== hero text: medium ===== */
+.hs-t{max-width:700px}
+@media(min-width:768px){.hs-c{padding-top:64px;padding-bottom:112px}}
+.hs-chip{font-size:14px;height:34px;padding:0 16px}
+.hs-en{font-size:13px}
+.hs-en2{font-size:25px}
+.hs h1{font-size:67px}
+.hs-h{font-size:54px}
+.hs .lede{font-size:21px;margin-top:24px}
+.hs .sm{font-size:16.5px;margin-top:10px;line-height:1.7}
+.hs .go{margin-top:34px}
+.hs .go .btn{height:54px;padding:0 28px;font-size:15.5px}
+@media(max-width:1100px){.hs h1{font-size:58px}.hs-h{font-size:47px}.hs .lede{font-size:19.5px}.hs .sm{font-size:15.5px}}
+@media(max-width:767px){
+.hs-chip{font-size:12px;height:30px;padding:0 12px}
+.hs-en{font-size:12px}
+.hs-en2{font-size:20.5px}
+.hs h1{font-size:43px}
+.hs-h{font-size:33px}
+.hs .lede{font-size:17.5px;margin-top:16px}
+.hs .sm{font-size:14.5px;margin-top:10px}
+.hs .go{margin-top:22px}
+.hs .go .btn{height:50px;padding:0 10px;font-size:14.5px}
+}
+.hs-s3 .hs-en2{font-size:26px}.hs-s3 .hs-h{font-size:58px}.hs-s3 .lede{font-size:22.5px}.hs-s3 .sm{font-size:17.5px}
+@media(max-width:1100px){.hs-s3 .hs-h{font-size:50px}.hs-s3 .lede{font-size:20.5px}.hs-s3 .sm{font-size:16.5px}}
+@media(max-width:767px){.hs-s3 .hs-en2{font-size:21px}.hs-s3 .hs-h{font-size:34.5px}.hs-s3 .lede{font-size:18.5px}.hs-s3 .sm{font-size:15.5px}}
+.drs .cvg{display:grid;grid-template-columns:1fr 1fr;gap:6px 34px;margin-top:8px}
+.drs .cvg .w{grid-column:1/-1}
+.drs .cvg h5{font-size:13px;letter-spacing:.12em;color:var(--gold);margin:20px 0 8px;font-weight:700}
+.drs .cvg .cv{display:block;margin-top:0}
+.drs .cvg .cv li{margin-bottom:5px}
+@media(max-width:767px){.drs .cvg{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.hs-s,.hs-bg{transition:none}.hs-bg{transform:none}.hs-dots [aria-selected=true] i::after{animation:none;transform:none}}
+/* 슬라이드 바로 아래 상담 안내: 슬라이드와 비슷한 짙은 남색으로 */
+.cta.cta-top{background:linear-gradient(120deg,#2e5d8e 0%,#4479ad 100%);border-top:1px solid rgba(255,255,255,.12)}
+.cta.cta-top::before{border-color:rgba(255,255,255,.18)}
+.cta.cta-top p{color:rgba(255,255,255,.85)}
+/* 2번째 슬라이드: PC에서 사진을 화면 높이에 맞춰 오른쪽에 작게, 왼쪽은 남색 배경으로 자연스럽게 */
+@media(min-width:768px){
+.hs-s1 .hs-bg{left:auto;right:7%;top:10%;bottom:auto;width:80%;height:80%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 30%,#000 90%,transparent 100%),linear-gradient(180deg,transparent 0,#000 12%,#000 88%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 0,#000 30%,#000 90%,transparent 100%),linear-gradient(180deg,transparent 0,#000 12%,#000 88%,transparent 100%);mask-composite:intersect}
+.hs-s2 .hs-bg{left:auto;right:12%;top:14.8%;bottom:auto;height:70.4%;width:auto;max-width:100%;aspect-ratio:1800/1205;object-position:100% 50%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 35%,#000 88%,transparent 100%),linear-gradient(180deg,transparent 0,#000 10%,#000 90%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 0,#000 35%,#000 88%,transparent 100%),linear-gradient(180deg,transparent 0,#000 10%,#000 90%,transparent 100%);mask-composite:intersect}
+.hs-s3 .hs-bg{left:auto;right:27%;width:auto;max-width:100%;aspect-ratio:1200/1600;object-position:50% 50%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 30%,#000 85%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 30%,#000 85%,transparent 100%)}
+}
+/* 화면 높이가 낮은 PC(노트북)에서 슬라이드 넘김 버튼이 첫 화면 안에 보이도록 */
+@media(min-width:768px) and (max-height:860px){
+.hs-c{padding-top:36px;padding-bottom:86px}
+.hs h1{font-size:56px}
+.hs-h,.hs-s3 .hs-h{font-size:46px}
+.hs h1,.hs-h{margin-top:16px}
+.hs .lede{margin-top:16px}
+.hs .go{margin-top:22px}
+.hs-ui{bottom:22px}
+}
+@media(min-width:768px) and (max-height:700px){
+.hs-c{padding-top:24px;padding-bottom:76px}
+.hs h1{font-size:48px}
+.hs-h,.hs-s3 .hs-h{font-size:40px}
+.hs h1,.hs-h{margin-top:12px}
+.hs .lede,.hs-s3 .lede{font-size:18px;margin-top:12px}
+.hs .sm,.hs-s3 .sm{font-size:15px;margin-top:8px}
+.hs .go{margin-top:18px}
+.hs .go .btn{height:48px}
+.hs-ui{bottom:16px}
+}
+/* Why Ace 제목 크게 (2배) */
+.sh .eyebrow.ey-big{font-family:inherit;font-size:24px;line-height:1.2;letter-spacing:.18em;font-weight:700;gap:16px;margin:0}
+.sh .eyebrow.ey-big::before{width:40px;height:2px}
+@media(max-width:767px){.sh .eyebrow.ey-big{font-size:21px}.sh .eyebrow.ey-big::before{width:30px}}
+/* 오시는 길: 병원 대기실·약도 사진을 배경으로 */
+#map.locbg{position:relative;overflow:hidden;background:#eef2f6 url(assets/location-bg.jpg) right bottom/cover no-repeat}
+#map.locbg .lc{position:relative;background:rgba(255,255,255,.93);border:1px solid rgba(255,255,255,.7);box-shadow:0 10px 30px rgba(6,34,72,.12);padding:24px 26px 26px;max-width:360px;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+#map.locbg h3{margin:8px 0 14px}
+#map.locbg .lm li{font-size:14.5px}
+#map.locbg .btnrow{margin-top:18px}
+@media(min-width:1101px){
+.hl{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)}
+#map.locbg{padding:22px;min-height:510px}
+#map.locbg .lc{max-width:250px;padding:22px 22px 24px}
+#map.locbg .addr{font-size:17px}
+#hours{display:flex;flex-direction:column}
+#hours .btnrow{margin-top:auto;padding-top:24px}
+#map.locbg .nw{white-space:nowrap}
+}
+@media(min-width:1101px) and (max-width:1320px){.hl{grid-template-columns:minmax(0,1fr) minmax(0,1.45fr)}}
+@media(max-width:1100px){
+#map.locbg{padding:0;background:#f2f5f9 url(assets/location-bg.jpg) center 16px/72% auto no-repeat;padding-top:calc(45.3% + 32px)}
+#map.locbg .lc{max-width:none;box-shadow:none;border:0;border-top:1px solid var(--line);background:#fff;padding:22px 22px 26px;-webkit-backdrop-filter:none;backdrop-filter:none}
+}
+/* 휴대폰: 위쪽 메뉴 줄 숨김 + 로고 바탕 밝은 파란색 */
+@media(max-width:767px){
+:root{--hd:62px}
+#hd nav.mnav{display:none!important}
+#hd{background:linear-gradient(180deg,#e4f2fd 0%,#cce5fa 100%);border-bottom:1px solid #b3d6f2}
+}
+.t-m{display:none}br.m-only{display:none}
+@media(max-width:767px){.hs .go{display:none!important}.hs-s1 .sm{display:none!important}.t-pc{display:none}.t-m{display:inline}br.m-only{display:inline}}
+/* 휴대폰: 1·2번 슬라이드 사진을 덜 확대(가로 폭에 맞춤), 2번 설명 숨김 */
+@media(max-width:767px){
+.hs-s1 .hs-bg,.hs-s2 .hs-bg{inset:0 0 auto 0;width:100%;height:auto;object-fit:contain;-webkit-mask-image:linear-gradient(180deg,#000 70%,transparent 100%);mask-image:linear-gradient(180deg,#000 70%,transparent 100%)}
+.hs-s1::before,.hs-s2::before{background:linear-gradient(180deg,rgba(6,34,72,0) 0,rgba(6,34,72,0) 140px,rgba(6,34,72,.9) 290px,rgba(6,34,72,.96) 100%)}
+.hs-s2 .sm{display:none!important}
+/* 휴대폰: Why Ace 부분, 대표 진료 사진, 숫자 안내 줄 숨김 */
+section.kp,section.stats{display:none!important}
+.rows .row>.im{display:none!important}
+}
+/* 휴대폰 전용: 원장 인사말 (사진 위에 글) */
+.m-greet{display:none}
+@media(max-width:767px){
+.m-greet{display:block;position:relative;overflow:hidden;background:#061f40;color:#fff}
+.m-greet .mg-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 0}
+.m-greet::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,31,64,.3) 0,rgba(6,31,64,.34) 230px,rgba(6,31,64,.88) 330px,rgba(6,31,64,.95) 100%)}
+.m-greet .mg-tx{position:relative;z-index:1;padding:280px 22px 64px}
+.m-greet .mg-q{display:block;font-family:Georgia,serif;font-size:72px;line-height:.6;height:34px;color:#8fd3ff;opacity:.9}
+.m-greet h2{font-family:var(--serif);font-size:31px;font-weight:800;line-height:1.35;letter-spacing:-.04em;margin:8px 0 26px}
+.m-greet p{font-size:14.5px;font-weight:400;line-height:1.85;color:rgba(255,255,255,.86);margin-top:20px;letter-spacing:-.03em}
+.m-greet .rv{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}
+.m-greet .rv.in{opacity:1;transform:none}
+}
+</style>
+</head>
+<body data-cat="" data-file="index.html">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <linearGradient id="enamel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#d9e1e8"/></linearGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8e979d"/><stop offset=".45" stop-color="#eef1f3"/><stop offset="1" stop-color="#6f787e"/></linearGradient>
+  <linearGradient id="room" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef1f6"/><stop offset="1" stop-color="#cbd3df"/></linearGradient>
+  <symbol id="tooth" viewBox="0 0 200 200"><path d="M60 40C60 20 90 18 100 30C110 18 140 20 140 40C146 70 136 90 132 110C128 140 124 170 112 172C104 172 104 140 100 130C96 140 96 172 88 172C76 170 72 140 68 110C64 90 54 70 60 40Z" fill="url(#enamel)"/></symbol>
+  <symbol id="logo" viewBox="0 0 157.6 39.7"><linearGradient id="lgB" gradientUnits="userSpaceOnUse" x1="0" y1="0.50" x2="0" y2="38.00"><stop offset="0" stop-color="#084480"/><stop offset="1" stop-color="#0088ce"/></linearGradient><path d="M3.06 19.15C3.08 19.76 3.50 20.31 3.68 20.53L3.68 20.53C3.69 20.66 3.70 20.80 3.72 20.93L3.72 20.93C3.75 21.25 3.80 21.57 3.85 21.89L3.85 21.89C3.67 21.53 3.38 21.03 3.07 20.80L3.07 20.80C2.34 20.26 1.17 20.50 1.17 20.50C1.17 20.50 1.46 21.61 2.23 21.99L2.23 21.99C2.98 22.37 3.66 22.35 3.93 22.32L3.93 22.32C4.04 22.95 4.19 23.58 4.38 24.19L4.38 24.19C4.16 23.86 3.89 23.52 3.62 23.34L3.62 23.34C2.73 22.76 1.37 23.11 1.37 23.11L1.37 23.11C1.37 23.11 1.77 24.39 2.71 24.79L2.71 24.79C3.56 25.16 4.32 25.11 4.66 25.06L4.66 25.06C4.89 25.75 5.15 26.42 5.45 27.05L5.45 27.05C5.19 26.79 4.88 26.52 4.60 26.40L4.60 26.40C3.60 26 2.29 26.61 2.29 26.61L2.29 26.61C2.29 26.61 2.90 27.81 3.91 28.03L3.91 28.03C4.81 28.23 5.54 28.05 5.89 27.94L5.89 27.94C6.23 28.56 6.60 29.15 7 29.72L7 29.72C6.70 29.50 6.35 29.31 6.05 29.25L6.05 29.25C4.98 29.03 3.75 29.90 3.75 29.90L3.75 29.90C3.75 29.90 4.56 30.98 5.62 31.01L5.62 31.01C6.55 31.02 7.27 30.71 7.61 30.53L7.61 30.53C8.03 31.06 8.48 31.56 8.94 32.02L8.94 32.02C8.62 31.88 8.26 31.77 7.96 31.77L7.96 31.77C6.85 31.76 5.75 32.87 5.75 32.87L5.75 32.87C5.75 32.87 6.74 33.79 7.81 33.61L7.81 33.61C8.74 33.45 9.40 33.01 9.72 32.76L9.72 32.76C10.20 33.19 10.70 33.58 11.21 33.94L11.21 33.94C10.88 33.87 10.54 33.83 10.26 33.88L10.26 33.88C9.13 34.10 8.20 35.42 8.20 35.42L8.20 35.42C8.20 35.42 9.35 36.15 10.40 35.76L10.40 35.76C11.28 35.43 11.88 34.89 12.17 34.57L12.17 34.57C12.68 34.87 13.19 35.15 13.71 35.38L13.71 35.38C13.41 35.39 13.11 35.42 12.87 35.52L12.87 35.52C11.77 35.95 11.04 37.45 11.04 37.45L11.04 37.45C11.04 37.45 12.32 37.96 13.32 37.36L13.32 37.36C14.13 36.87 14.64 36.24 14.89 35.85L14.89 35.85C15.49 36.06 16.08 36.21 16.65 36.30L16.65 36.30C16.31 36.37 15.97 36.47 15.71 36.62L15.71 36.62C14.67 37.27 14.17 38.91 14.17 38.91L14.17 38.91C14.17 38.91 15.55 39.17 16.46 38.38L16.46 38.38C17.29 37.66 17.70 36.83 17.87 36.44L17.87 36.44C18.72 36.49 19.47 36.61 20.13 36.77L20.13 36.77C19.74 36.82 19.28 36.91 18.97 37.10L18.97 37.10C18.09 37.63 17.68 39.01 17.68 39.01L17.68 39.01C17.68 39.01 18.83 39.22 19.59 38.56L19.59 38.56C20.27 37.97 20.62 37.30 20.76 36.96L20.76 36.96C21.53 37.21 22.16 37.64 22.87 38.03L22.87 38.03C23.16 38.18 23.38 38.33 23.63 38.56L23.63 38.56C23.86 38.75 24.25 39.09 24.54 38.80L24.54 38.80C24.69 38.65 24.72 38.49 24.68 38.34L24.68 38.34C24.55 37.88 23.72 37.47 23.48 37.31L23.48 37.31C23.15 37.09 22.80 36.90 22.44 36.74L22.44 36.74C22.32 36.68 21.18 36.34 21.18 36.29L21.18 36.29C21.17 36.06 21.12 35.76 21.03 35.42L21.03 35.42C20.79 35.34 20.54 35.26 20.28 35.18L20.28 35.18C19.92 35.06 19.57 34.95 19.22 34.85L19.22 34.85C19.30 35.15 19.41 35.46 19.59 35.71L19.59 35.71C19.67 35.82 19.76 35.91 19.87 36.01L19.87 36.01C19.40 35.93 18.90 35.87 18.38 35.84L18.38 35.84C18.37 35.53 18.32 35.07 18.16 34.53L18.16 34.53C17.52 34.35 16.91 34.17 16.33 34.01L16.33 34.01C16.23 33.98 16.12 33.95 16.02 33.92L16.02 33.92C16.11 34.29 16.24 34.66 16.46 34.97L16.46 34.97C16.68 35.27 17.06 35.55 17.42 35.76L17.42 35.76C16.81 35.68 16.18 35.54 15.54 35.34L15.54 35.34C15.58 35.02 15.63 34.46 15.53 33.78L15.53 33.78C14.74 33.56 14.10 33.37 13.61 33.19L13.61 33.19C13.65 33.49 13.72 33.78 13.85 34.05L13.85 34.05C14.02 34.40 14.37 34.76 14.70 35.05L14.70 35.05C14.08 34.81 13.47 34.53 12.85 34.19L12.85 34.19C12.93 33.92 13.03 33.50 13.06 32.98L13.06 32.98C12.98 32.94 12.90 32.90 12.82 32.86L12.82 32.86C12.22 32.53 11.73 32.20 11.32 31.84L11.32 31.84C11.32 32.11 11.35 32.39 11.42 32.64L11.42 32.64C11.52 33 11.77 33.38 12.03 33.70L12.03 33.70C11.48 33.36 10.93 32.97 10.40 32.55L10.40 32.55C10.53 32.29 10.70 31.87 10.81 31.33L10.81 31.33C10.19 30.60 9.88 29.77 9.73 28.72L9.73 28.72C9.48 29.21 9.18 30.02 9.27 30.78L9.27 30.78C9.32 31.15 9.50 31.58 9.70 31.95L9.70 31.95C9.20 31.50 8.72 31.01 8.26 30.48L8.26 30.48C8.50 30.15 8.92 29.45 9.10 28.45L9.10 28.45C9.32 27.31 8.54 26.20 8.54 26.20L8.54 26.20C8.54 26.20 7.50 27.33 7.46 28.53L7.46 28.53C7.44 28.93 7.57 29.42 7.72 29.83L7.72 29.83C7.28 29.27 6.87 28.68 6.49 28.05L6.49 28.05C6.76 27.79 7.30 27.18 7.65 26.21L7.65 26.21C8.03 25.14 7.46 23.91 7.46 23.91L7.46 23.91C7.46 23.91 6.29 24.82 6.06 25.98L6.06 25.98C5.98 26.39 6.04 26.96 6.13 27.41L6.13 27.41C5.77 26.74 5.45 26.03 5.18 25.29L5.18 25.29C5.48 25.09 6.10 24.60 6.58 23.72L6.58 23.72C7.11 22.75 6.75 21.45 6.75 21.45L6.75 21.45C6.75 21.45 5.49 22.12 5.09 23.20L5.09 23.20C4.95 23.58 4.92 24.13 4.94 24.58L4.94 24.58C4.88 24.42 4.82 24.25 4.77 24.08L4.77 24.08C4.60 23.57 4.47 23.04 4.36 22.51L4.36 22.51C4.63 22.34 5.14 21.96 5.56 21.28L5.56 21.28C6.05 20.48 5.80 19.35 5.80 19.35L5.80 19.35C5.80 19.35 4.70 19.86 4.32 20.76L4.32 20.76C4.24 20.95 4.19 21.20 4.16 21.46L4.16 21.46C4.10 21.03 4.05 20.61 4.01 20.18L4.01 20.18C4.01 20.16 4.01 20.13 4.01 20.11L4.01 20.11C4.11 19.83 4.19 19.48 4.12 19.13L4.12 19.13C3.95 18.22 3.46 17.72 3.46 17.72L3.46 17.72C3.46 17.72 3.04 18.60 3.06 19.15L3.06 19.15Z" fill="#0a7a9b"/><path d="M48.22 19.13C48.15 19.48 48.23 19.83 48.33 20.11L48.33 20.11C48.33 20.13 48.33 20.16 48.33 20.18L48.33 20.18C48.29 20.61 48.24 21.03 48.18 21.46L48.18 21.46C48.15 21.20 48.11 20.95 48.02 20.76L48.02 20.76C47.64 19.86 46.54 19.35 46.54 19.35L46.54 19.35C46.54 19.35 46.29 20.48 46.78 21.28L46.78 21.28C47.20 21.96 47.71 22.34 47.98 22.51L47.98 22.51C47.87 23.04 47.74 23.57 47.58 24.08L47.58 24.08C47.52 24.25 47.46 24.42 47.41 24.58L47.41 24.58C47.42 24.13 47.39 23.58 47.25 23.20L47.25 23.20C46.85 22.12 45.59 21.45 45.59 21.45L45.59 21.45C45.59 21.45 45.23 22.75 45.76 23.72L45.76 23.72C46.25 24.60 46.86 25.09 47.17 25.29L47.17 25.29C46.89 26.03 46.57 26.74 46.21 27.41L46.21 27.41C46.30 26.96 46.37 26.39 46.28 25.98L46.28 25.98C46.05 24.82 44.88 23.91 44.88 23.91L44.88 23.91C44.88 23.91 44.31 25.14 44.69 26.21L44.69 26.21C45.04 27.18 45.58 27.79 45.85 28.05L45.85 28.05C45.48 28.68 45.06 29.27 44.62 29.83L44.62 29.83C44.77 29.42 44.90 28.93 44.88 28.53L44.88 28.53C44.84 27.33 43.80 26.20 43.80 26.20L43.80 26.20C43.80 26.20 43.03 27.31 43.24 28.45L43.24 28.45C43.42 29.45 43.85 30.15 44.09 30.48L44.09 30.48C43.63 31.01 43.14 31.50 42.64 31.95L42.64 31.95C42.84 31.58 43.03 31.15 43.07 30.78L43.07 30.78C43.16 30.02 42.86 29.21 42.62 28.72L42.62 28.72C42.47 29.77 42.15 30.60 41.53 31.33L41.53 31.33C41.64 31.87 41.81 32.29 41.94 32.55L41.94 32.55C41.41 32.97 40.87 33.36 40.31 33.70L40.31 33.70C40.57 33.38 40.82 33 40.92 32.64L40.92 32.64C40.99 32.39 41.02 32.11 41.02 31.84L41.02 31.84C40.62 32.20 40.12 32.53 39.52 32.86L39.52 32.86C39.45 32.90 39.36 32.94 39.28 32.98L39.28 32.98C39.31 33.50 39.41 33.92 39.49 34.19L39.49 34.19C38.88 34.53 38.26 34.81 37.65 35.05L37.65 35.05C37.97 34.76 38.32 34.40 38.49 34.05L38.49 34.05C38.62 33.78 38.70 33.49 38.73 33.19L38.73 33.19C38.24 33.37 37.60 33.56 36.82 33.78L36.82 33.78C36.71 34.46 36.76 35.02 36.81 35.34L36.81 35.34C36.16 35.54 35.53 35.68 34.92 35.76L34.92 35.76C35.28 35.55 35.66 35.27 35.88 34.97L35.88 34.97C36.10 34.66 36.24 34.29 36.32 33.92L36.32 33.92C36.22 33.95 36.12 33.98 36.02 34.01L36.02 34.01C35.44 34.17 34.82 34.35 34.18 34.53L34.18 34.53C34.03 35.07 33.98 35.53 33.97 35.84L33.97 35.84C33.44 35.87 32.95 35.93 32.48 36.01L32.48 36.01C32.58 35.91 32.68 35.82 32.75 35.71L32.75 35.71C32.93 35.46 33.05 35.15 33.12 34.85L33.12 34.85C32.77 34.95 32.42 35.06 32.06 35.18L32.06 35.18C31.81 35.26 31.55 35.34 31.31 35.42L31.31 35.42C31.22 35.76 31.18 36.06 31.16 36.29L31.16 36.29C31.16 36.34 30.03 36.68 29.90 36.74L29.90 36.74C29.54 36.90 29.19 37.09 28.86 37.31L28.86 37.31C28.62 37.47 27.79 37.88 27.66 38.34L27.66 38.34C27.62 38.49 27.65 38.65 27.80 38.80L27.80 38.80C28.09 39.09 28.48 38.75 28.71 38.56L28.71 38.56C28.96 38.33 29.18 38.18 29.47 38.03L29.47 38.03C30.18 37.64 30.81 37.21 31.58 36.96L31.58 36.96C31.73 37.30 32.07 37.97 32.75 38.56L32.75 38.56C33.51 39.22 34.66 39.01 34.66 39.01L34.66 39.01C34.66 39.01 34.25 37.63 33.37 37.10L33.37 37.10C33.06 36.91 32.60 36.82 32.21 36.77L32.21 36.77C32.87 36.61 33.62 36.49 34.47 36.44L34.47 36.44C34.64 36.83 35.05 37.66 35.88 38.38L35.88 38.38C36.79 39.17 38.17 38.91 38.17 38.91L38.17 38.91C38.17 38.91 37.68 37.27 36.63 36.62L36.63 36.62C36.37 36.47 36.03 36.37 35.69 36.30L35.69 36.30C36.27 36.21 36.86 36.06 37.45 35.85L37.45 35.85C37.70 36.24 38.21 36.87 39.02 37.36L39.02 37.36C40.02 37.96 41.30 37.45 41.30 37.45L41.30 37.45C41.30 37.45 40.57 35.95 39.47 35.52L39.47 35.52C39.23 35.42 38.93 35.39 38.63 35.38L38.63 35.38C39.15 35.15 39.66 34.87 40.17 34.57L40.17 34.57C40.47 34.89 41.06 35.43 41.94 35.76L41.94 35.76C42.99 36.15 44.14 35.42 44.14 35.42L44.14 35.42C44.14 35.42 43.21 34.10 42.08 33.88L42.08 33.88C41.81 33.83 41.46 33.87 41.14 33.94L41.14 33.94C41.64 33.58 42.14 33.19 42.62 32.76L42.62 32.76C42.94 33.01 43.61 33.45 44.53 33.61L44.53 33.61C45.60 33.79 46.59 32.87 46.59 32.87L46.59 32.87C46.59 32.87 45.49 31.76 44.38 31.77L44.38 31.77C44.08 31.77 43.73 31.88 43.40 32.02L43.40 32.02C43.87 31.56 44.31 31.06 44.74 30.53L44.74 30.53C45.08 30.71 45.79 31.02 46.73 31.01L46.73 31.01C47.78 30.98 48.59 29.90 48.59 29.90L48.59 29.90C48.59 29.90 47.36 29.03 46.30 29.25L46.30 29.25C45.99 29.31 45.65 29.50 45.34 29.72L45.34 29.72C45.74 29.15 46.11 28.56 46.45 27.94L46.45 27.94C46.80 28.05 47.54 28.23 48.43 28.03L48.43 28.03C49.44 27.81 50.05 26.61 50.05 26.61L50.05 26.61C50.05 26.61 48.74 26 47.75 26.40L47.75 26.40C47.46 26.52 47.15 26.79 46.89 27.05L46.89 27.05C47.19 26.42 47.45 25.75 47.68 25.06L47.68 25.06C48.02 25.11 48.78 25.16 49.64 24.79L49.64 24.79C50.57 24.39 50.97 23.11 50.97 23.11L50.97 23.11C50.97 23.11 49.62 22.76 48.72 23.34L48.72 23.34C48.45 23.52 48.18 23.86 47.96 24.19L47.96 24.19C48.15 23.58 48.30 22.95 48.42 22.32L48.42 22.32C48.68 22.35 49.36 22.37 50.11 21.99L50.11 21.99C50.89 21.61 51.17 20.50 51.17 20.50L51.17 20.50C51.17 20.50 50.01 20.26 49.28 20.80L49.28 20.80C48.96 21.03 48.67 21.53 48.49 21.89L48.49 21.89C48.54 21.57 48.59 21.25 48.62 20.93L48.62 20.93C48.64 20.80 48.65 20.66 48.66 20.53L48.66 20.53C48.84 20.31 49.26 19.76 49.28 19.15L49.28 19.15C49.30 18.60 48.88 17.72 48.88 17.72L48.88 17.72C48.88 17.72 48.39 18.22 48.22 19.13L48.22 19.13Z" fill="#0a7a9b"/><path d="M4.85 11.79L0.54 12.38C2.25 13.83 4.09 15.05 6.02 16.03L6.02 16.03L6.02 11.10L8.37 11.10L8.37 10.32C6.92 9.54 5.54 8.59 4.26 7.47L4.85 11.79Z" fill="url(#lgB)"/><path d="M43.97 10.32L43.97 11.10L46.32 11.10L46.32 16.03C48.25 15.05 50.10 13.83 51.80 12.38L51.80 12.38L47.49 11.79L48.08 7.47C46.80 8.59 45.42 9.54 43.97 10.32Z" fill="url(#lgB)"/><path d="M7.19 19.25L9.63 19.25L9.63 12.19L7.19 12.19L7.19 19.25Z" fill="#003a70"/><path d="M42.71 19.25L45.15 19.25L45.15 12.19L42.71 12.19L42.71 19.25Z" fill="#003a70"/><path d="M26.17 37.97L26.17 37.97L26.95 37.58C28.33 36.88 30.04 36.21 32.19 35.52L32.19 35.52C33.62 35.06 35 34.67 36.23 34.32L36.23 34.32C37.99 33.83 39.16 33.50 39.80 33.15L39.80 33.15C42.63 31.60 43.09 29.97 43.09 26.66L43.09 26.66L43.09 0.47L9.25 0.47L9.25 26.66C9.25 29.97 9.71 31.60 12.54 33.15L12.54 33.15C13.18 33.50 14.35 33.83 16.12 34.32L16.12 34.32C17.34 34.67 18.71 35.05 20.16 35.52L20.16 35.52C22.30 36.21 24.01 36.88 25.39 37.58L25.39 37.58L26.17 37.97L26.17 37.97Z" fill="#ffffff"/><path d="M26.17 37.97L26.17 37.97L26.95 37.58C28.33 36.88 30.04 36.21 32.19 35.52L32.19 35.52C33.62 35.06 35 34.67 36.23 34.32L36.23 34.32C37.99 33.83 39.16 33.50 39.80 33.15L39.80 33.15C42.63 31.60 43.09 29.97 43.09 26.66L43.09 26.66L43.09 0.47L9.25 0.47L9.25 26.66C9.25 29.97 9.71 31.60 12.54 33.15L12.54 33.15C13.18 33.50 14.35 33.83 16.12 34.32L16.12 34.32C17.34 34.67 18.71 35.05 20.16 35.52L20.16 35.52C22.30 36.21 24.01 36.88 25.39 37.58L25.39 37.58L26.17 37.97L26.17 37.97ZM25.86 36.65C24.43 35.93 22.67 35.24 20.47 34.53L20.47 34.53C19.01 34.06 17.63 33.67 16.40 33.33L16.40 33.33C14.76 32.87 13.57 32.53 13.03 32.24L13.03 32.24C10.67 30.95 10.29 29.77 10.29 26.66L10.29 26.66L10.29 1.50L42.06 1.50L42.06 26.66C42.06 29.77 41.68 30.95 39.31 32.24L39.31 32.24C38.76 32.53 37.58 32.87 35.94 33.33L35.94 33.33C34.72 33.67 33.33 34.06 31.87 34.53L31.87 34.53C29.67 35.24 27.91 35.93 26.48 36.65L26.48 36.65L26.17 36.81L25.86 36.65Z" fill="url(#lgB)" fill-rule="evenodd"/><path d="M10.98 19.22L26.17 19.22L26.17 2.20L10.98 2.20L10.98 19.22Z" fill="url(#lgB)"/><path d="M26.17 19.22L26.17 36.04C27.85 35.19 29.79 34.47 31.66 33.87L31.66 33.87C35.03 32.79 38.14 32.09 38.98 31.63L38.98 31.63C40.98 30.54 41.37 29.70 41.37 26.66L41.37 26.66L41.37 19.22L26.17 19.22Z" fill="url(#lgB)"/><path d="M31.34 7.74L30.62 7.74L30.99 6.81L31.34 7.74L31.34 7.74ZM32.45 9.02L32.45 8.89C32.43 8.88 32.39 8.86 32.34 8.82C32.28 8.79 32.24 8.72 32.19 8.61L31.27 6.30C31.24 6.22 31.22 6.15 31.21 6.07C31.20 6 31.20 5.96 31.20 5.93L30.58 5.93L30.50 6.10L30.64 6.14C30.69 6.15 30.72 6.19 30.74 6.24C30.77 6.30 30.76 6.36 30.73 6.44L29.87 8.59C29.82 8.71 29.77 8.79 29.72 8.83C29.68 8.86 29.64 8.88 29.61 8.89L29.61 9.02L30.21 9.02C30.21 9 30.20 8.96 30.20 8.90C30.19 8.84 30.20 8.78 30.22 8.73L30.48 8.08L31.47 8.08L31.70 8.71C31.73 8.77 31.74 8.83 31.73 8.89C31.73 8.95 31.73 8.99 31.72 9.02L32.45 9.02Z" fill="#ad8724" fill-rule="evenodd"/><path d="M32.84 7.49C32.84 7.92 32.97 8.29 33.24 8.60C33.50 8.92 33.84 9.07 34.27 9.07C34.47 9.07 34.66 9.05 34.82 8.99C34.98 8.94 35.14 8.86 35.29 8.75L35.06 8.37C34.96 8.47 34.84 8.55 34.71 8.60C34.58 8.66 34.44 8.68 34.29 8.68C33.99 8.68 33.75 8.55 33.60 8.27C33.44 8 33.36 7.74 33.36 7.49C33.36 7.14 33.45 6.86 33.63 6.62C33.80 6.39 34.01 6.27 34.26 6.27C34.42 6.27 34.55 6.31 34.67 6.38C34.78 6.45 34.88 6.54 34.98 6.65L35.29 6.24C35.16 6.16 35 6.08 34.83 6C34.65 5.93 34.47 5.89 34.26 5.89C33.84 5.89 33.50 6.05 33.23 6.37C32.97 6.69 32.84 7.06 32.84 7.49Z" fill="#ad8724"/><path d="M38.25 8.43L38.05 8.43C38.02 8.51 37.98 8.58 37.92 8.62C37.87 8.66 37.79 8.68 37.68 8.68L36.87 8.68C36.81 8.68 36.76 8.67 36.73 8.63C36.71 8.60 36.69 8.56 36.69 8.50L36.69 7.55L37.54 7.55C37.62 7.55 37.69 7.55 37.78 7.56C37.86 7.57 37.92 7.58 37.95 7.59L37.95 7.16C37.91 7.16 37.86 7.17 37.77 7.18C37.69 7.19 37.61 7.20 37.54 7.20L36.69 7.20L36.69 6.34C36.69 6.32 36.70 6.30 36.71 6.29C36.72 6.28 36.74 6.27 36.75 6.27L37.62 6.27C37.71 6.27 37.78 6.30 37.83 6.34C37.88 6.39 37.92 6.45 37.95 6.53L38.14 6.53L38.11 5.93L35.93 5.93L35.84 6.11L35.99 6.15C36.08 6.17 36.14 6.21 36.17 6.27C36.19 6.34 36.21 6.42 36.21 6.52L36.21 8.55C36.21 8.68 36.20 8.78 36.18 8.85C36.17 8.93 36.15 8.99 36.15 9.02L38.21 9.02L38.25 8.43Z" fill="#ad8724"/><path d="M30.14 11.77L29.80 11.77L29.80 10.39C29.80 10.37 29.80 10.36 29.81 10.36C29.82 10.35 29.82 10.35 29.84 10.35L30.16 10.35C30.32 10.35 30.45 10.42 30.54 10.56C30.64 10.69 30.69 10.87 30.69 11.07C30.69 11.28 30.64 11.45 30.54 11.58C30.44 11.71 30.31 11.77 30.14 11.77L30.14 11.77ZM30.17 10.15L29.35 10.15L29.29 10.26L29.38 10.28C29.44 10.29 29.47 10.31 29.49 10.35C29.50 10.39 29.51 10.44 29.51 10.50L29.51 11.70C29.51 11.77 29.51 11.83 29.50 11.88C29.49 11.92 29.48 11.95 29.48 11.97L30.17 11.97C30.42 11.97 30.62 11.89 30.77 11.71C30.92 11.53 30.99 11.32 30.99 11.07C30.99 10.81 30.91 10.60 30.76 10.42C30.62 10.24 30.42 10.15 30.17 10.15Z" fill="#ad8724" fill-rule="evenodd"/><path d="M32.55 11.62L32.43 11.62C32.42 11.67 32.39 11.71 32.36 11.73C32.32 11.76 32.27 11.77 32.21 11.77L31.73 11.77C31.70 11.77 31.67 11.76 31.65 11.75C31.63 11.73 31.63 11.70 31.63 11.66L31.63 11.10L32.13 11.10C32.17 11.10 32.22 11.10 32.27 11.11C32.32 11.12 32.35 11.12 32.37 11.13L32.37 10.87C32.35 10.88 32.32 10.88 32.27 10.89C32.22 10.89 32.17 10.90 32.13 10.90L31.63 10.90L31.63 10.39C31.63 10.38 31.63 10.37 31.64 10.36C31.65 10.35 31.65 10.35 31.67 10.35L32.18 10.35C32.23 10.35 32.27 10.36 32.30 10.39C32.33 10.42 32.35 10.46 32.37 10.50L32.48 10.50L32.46 10.15L31.18 10.15L31.12 10.26L31.21 10.28C31.26 10.29 31.30 10.31 31.32 10.35C31.33 10.39 31.34 10.44 31.34 10.50L31.34 11.70C31.34 11.77 31.34 11.83 31.33 11.88C31.32 11.92 31.31 11.95 31.31 11.97L32.53 11.97L32.55 11.62Z" fill="#ad8724"/><path d="M33.80 10.15L33.75 10.25L33.84 10.27C33.88 10.28 33.91 10.31 33.92 10.35C33.93 10.39 33.94 10.44 33.94 10.50L33.94 11.44L33.20 10.31C33.18 10.28 33.16 10.25 33.15 10.22C33.14 10.19 33.13 10.16 33.13 10.15L32.71 10.15L32.65 10.26L32.74 10.28C32.79 10.29 32.83 10.31 32.84 10.35C32.86 10.39 32.87 10.44 32.87 10.50L32.87 11.70C32.87 11.77 32.87 11.83 32.85 11.88C32.84 11.92 32.84 11.95 32.84 11.97L33.15 11.97C33.15 11.95 33.14 11.92 33.13 11.87C33.12 11.83 33.12 11.77 33.12 11.70L33.12 10.65L33.96 11.97L34.18 11.97L34.18 10.43C34.18 10.36 34.19 10.30 34.20 10.25C34.22 10.20 34.23 10.17 34.24 10.15L33.80 10.15Z" fill="#ad8724"/><path d="M35.92 10.51L35.90 10.15L34.46 10.15L34.44 10.51L34.55 10.51C34.57 10.46 34.60 10.42 34.62 10.39C34.65 10.36 34.69 10.35 34.75 10.35L35 10.35C35.01 10.35 35.01 10.35 35.02 10.36C35.03 10.37 35.03 10.38 35.03 10.39L35.03 11.70C35.03 11.77 35.02 11.83 35.01 11.88C35 11.92 35 11.95 35 11.97L35.35 11.97C35.35 11.95 35.35 11.92 35.33 11.87C35.32 11.83 35.32 11.77 35.32 11.70L35.32 10.39C35.32 10.38 35.32 10.37 35.33 10.36C35.34 10.35 35.35 10.35 35.36 10.35L35.61 10.35C35.66 10.35 35.70 10.36 35.73 10.39C35.76 10.42 35.78 10.46 35.80 10.51L35.92 10.51Z" fill="#ad8724"/><path d="M36.73 11.21L36.30 11.21L36.52 10.66L36.73 11.21L36.73 11.21ZM37.38 11.97L37.38 11.89C37.37 11.89 37.35 11.88 37.32 11.86C37.29 11.84 37.26 11.80 37.23 11.73L36.69 10.37C36.67 10.32 36.66 10.28 36.66 10.23C36.65 10.19 36.65 10.16 36.65 10.15L36.28 10.15L36.23 10.25L36.31 10.27C36.34 10.28 36.37 10.30 36.38 10.33C36.39 10.36 36.39 10.40 36.37 10.45L35.86 11.72C35.83 11.79 35.80 11.84 35.77 11.86C35.75 11.88 35.72 11.89 35.71 11.90L35.71 11.97L36.06 11.97C36.06 11.96 36.06 11.94 36.06 11.90C36.05 11.87 36.06 11.83 36.07 11.80L36.22 11.42L36.81 11.42L36.94 11.79C36.96 11.83 36.96 11.86 36.96 11.90C36.96 11.93 36.96 11.96 36.95 11.97L37.38 11.97Z" fill="#ad8724" fill-rule="evenodd"/><path d="M38.86 11.62L38.74 11.62C38.72 11.67 38.69 11.71 38.66 11.73C38.62 11.76 38.57 11.77 38.51 11.77L38.05 11.77C38.01 11.77 37.98 11.76 37.96 11.74C37.94 11.73 37.94 11.70 37.94 11.66L37.94 10.44C37.94 10.37 37.94 10.31 37.96 10.26C37.97 10.20 37.98 10.17 37.99 10.15L37.49 10.15L37.43 10.26L37.52 10.28C37.57 10.29 37.61 10.31 37.62 10.35C37.64 10.39 37.65 10.44 37.65 10.50L37.65 11.70C37.65 11.77 37.64 11.83 37.63 11.88C37.62 11.92 37.62 11.95 37.61 11.97L38.83 11.97L38.86 11.62Z" fill="#ad8724"/><path d="M30.21 13.57C30.21 13.83 30.29 14.05 30.45 14.23C30.61 14.42 30.81 14.51 31.06 14.51C31.18 14.51 31.29 14.49 31.38 14.46C31.48 14.43 31.57 14.38 31.67 14.32L31.53 14.09C31.47 14.15 31.40 14.20 31.32 14.23C31.24 14.26 31.16 14.28 31.07 14.28C30.89 14.28 30.76 14.20 30.66 14.04C30.57 13.87 30.53 13.72 30.53 13.57C30.53 13.37 30.57 13.20 30.68 13.06C30.78 12.92 30.91 12.85 31.06 12.85C31.15 12.85 31.23 12.88 31.30 12.92C31.36 12.96 31.42 13.01 31.48 13.07L31.67 12.83C31.58 12.78 31.49 12.74 31.39 12.69C31.29 12.65 31.18 12.63 31.06 12.63C30.81 12.63 30.61 12.72 30.45 12.91C30.29 13.10 30.21 13.32 30.21 13.57Z" fill="#ad8724"/><path d="M33.24 14.12L33.12 14.12C33.10 14.17 33.07 14.21 33.04 14.24C33 14.26 32.95 14.27 32.89 14.27L32.42 14.27C32.38 14.27 32.36 14.26 32.34 14.25C32.32 14.23 32.31 14.20 32.31 14.17L32.31 12.94C32.31 12.87 32.32 12.81 32.34 12.76C32.35 12.71 32.36 12.67 32.37 12.65L31.86 12.65L31.81 12.76L31.90 12.78C31.95 12.80 31.98 12.82 32 12.85C32.02 12.89 32.03 12.94 32.03 13L32.03 14.20C32.03 14.28 32.02 14.34 32.01 14.38C32 14.43 32 14.46 31.99 14.48L33.21 14.48L33.24 14.12Z" fill="#ad8724"/><path d="M33.29 12.65L33.23 12.76L33.32 12.78C33.38 12.80 33.41 12.82 33.43 12.85C33.44 12.89 33.45 12.94 33.45 13L33.45 14.20C33.45 14.27 33.45 14.33 33.44 14.38C33.43 14.43 33.42 14.46 33.42 14.48L33.78 14.48C33.77 14.46 33.77 14.42 33.75 14.38C33.75 14.33 33.74 14.27 33.74 14.20L33.74 12.94C33.74 12.87 33.75 12.81 33.76 12.76C33.78 12.71 33.79 12.67 33.80 12.65L33.29 12.65Z" fill="#ad8724"/><path d="M35.11 12.65L35.06 12.75L35.15 12.78C35.19 12.79 35.21 12.81 35.23 12.85C35.24 12.89 35.25 12.94 35.25 13L35.25 13.94L34.51 12.82C34.49 12.79 34.47 12.75 34.46 12.72C34.45 12.69 34.44 12.67 34.44 12.65L34.02 12.65L33.96 12.76L34.05 12.78C34.10 12.80 34.14 12.82 34.15 12.85C34.17 12.89 34.18 12.94 34.18 13L34.18 14.20C34.18 14.27 34.17 14.33 34.17 14.38C34.16 14.43 34.15 14.46 34.15 14.48L34.46 14.48C34.46 14.46 34.45 14.42 34.44 14.38C34.43 14.33 34.43 14.27 34.43 14.20L34.43 13.15L35.27 14.48L35.49 14.48L35.49 12.93C35.49 12.86 35.50 12.80 35.51 12.75C35.53 12.71 35.54 12.67 35.55 12.65L35.11 12.65Z" fill="#ad8724"/><path d="M35.76 12.65L35.71 12.76L35.80 12.78C35.85 12.80 35.89 12.82 35.90 12.85C35.92 12.89 35.93 12.94 35.93 13L35.93 14.20C35.93 14.27 35.92 14.33 35.92 14.38C35.91 14.43 35.90 14.46 35.90 14.48L36.25 14.48C36.25 14.46 36.24 14.42 36.23 14.38C36.22 14.33 36.22 14.27 36.22 14.20L36.22 12.94C36.22 12.87 36.22 12.81 36.24 12.76C36.25 12.71 36.26 12.67 36.27 12.65L35.76 12.65Z" fill="#ad8724"/><path d="M36.55 13.57C36.55 13.83 36.63 14.05 36.78 14.23C36.94 14.42 37.14 14.51 37.39 14.51C37.51 14.51 37.62 14.49 37.72 14.46C37.81 14.43 37.91 14.38 38 14.32L37.86 14.09C37.80 14.15 37.73 14.20 37.65 14.23C37.57 14.26 37.49 14.28 37.41 14.28C37.23 14.28 37.09 14.20 37 14.04C36.91 13.87 36.86 13.72 36.86 13.57C36.86 13.37 36.91 13.20 37.01 13.06C37.12 12.92 37.24 12.85 37.39 12.85C37.48 12.85 37.56 12.88 37.63 12.92C37.69 12.96 37.76 13.01 37.81 13.07L38 12.83C37.92 12.78 37.83 12.74 37.72 12.69C37.62 12.65 37.51 12.63 37.39 12.63C37.14 12.63 36.94 12.72 36.78 12.91C36.63 13.10 36.55 13.32 36.55 13.57Z" fill="#ad8724"/><path d="M15.18 23.17C15.04 23.10 14.90 23.04 14.74 23C14.59 22.96 14.44 22.92 14.29 22.88C14.19 22.86 14.10 22.81 14.02 22.74C13.95 22.68 13.92 22.57 13.93 22.43C13.94 22.31 13.99 22.22 14.08 22.14C14.18 22.07 14.29 22.03 14.43 22.03C14.57 22.03 14.69 22.06 14.81 22.11C14.92 22.17 15.03 22.26 15.14 22.38L15.42 21.97C15.30 21.89 15.15 21.82 14.99 21.77C14.83 21.71 14.65 21.68 14.45 21.68C14.16 21.68 13.93 21.76 13.74 21.93C13.56 22.09 13.47 22.30 13.47 22.56C13.47 22.83 13.57 23.02 13.78 23.13C13.98 23.25 14.20 23.33 14.43 23.39C14.67 23.45 14.85 23.52 14.96 23.61C15.08 23.70 15.13 23.83 15.12 23.99C15.10 24.11 15.05 24.22 14.94 24.30C14.84 24.39 14.69 24.43 14.48 24.43C14.29 24.43 14.12 24.39 13.96 24.30C13.81 24.22 13.69 24.12 13.61 24L13.31 24.41C13.44 24.50 13.59 24.59 13.78 24.67C13.96 24.76 14.20 24.81 14.49 24.81C14.78 24.81 15.05 24.73 15.27 24.57C15.49 24.41 15.61 24.19 15.62 23.91C15.62 23.72 15.59 23.56 15.50 23.45C15.42 23.33 15.31 23.24 15.18 23.17Z" fill="#ad8724"/><path d="M16.18 23.25C16.18 23.67 16.31 24.03 16.56 24.34C16.82 24.65 17.15 24.80 17.56 24.80C17.75 24.80 17.93 24.77 18.09 24.72C18.24 24.67 18.39 24.59 18.54 24.48L18.32 24.11C18.23 24.21 18.11 24.28 17.98 24.34C17.85 24.39 17.72 24.42 17.58 24.42C17.29 24.42 17.06 24.29 16.91 24.02C16.76 23.75 16.69 23.49 16.69 23.25C16.69 22.91 16.77 22.63 16.94 22.40C17.11 22.17 17.31 22.06 17.55 22.06C17.70 22.06 17.83 22.09 17.94 22.16C18.05 22.23 18.15 22.32 18.24 22.42L18.54 22.03C18.41 21.94 18.26 21.87 18.10 21.80C17.93 21.72 17.75 21.69 17.55 21.69C17.15 21.69 16.82 21.84 16.56 22.16C16.31 22.47 16.18 22.83 16.18 23.25Z" fill="#ad8724"/><path d="M20.93 21.73L20.84 21.90L20.97 21.94C21.05 21.96 21.10 22 21.12 22.06C21.14 22.12 21.15 22.20 21.15 22.30L21.15 22.97L19.95 22.97L19.95 22.20C19.95 22.09 19.96 21.99 19.98 21.90C20 21.82 20.02 21.76 20.04 21.73L19.22 21.73L19.12 21.90L19.27 21.94C19.36 21.96 19.41 22 19.44 22.06C19.47 22.12 19.48 22.20 19.48 22.30L19.48 24.29C19.48 24.41 19.47 24.51 19.46 24.58C19.44 24.66 19.43 24.72 19.43 24.75L20 24.75C20 24.72 19.99 24.66 19.97 24.58C19.95 24.51 19.95 24.41 19.95 24.29L19.95 23.30L21.15 23.30L21.15 24.29C21.15 24.41 21.15 24.51 21.13 24.58C21.12 24.66 21.10 24.72 21.10 24.75L21.68 24.75C21.67 24.72 21.66 24.66 21.64 24.58C21.63 24.51 21.62 24.41 21.62 24.29L21.62 22.20C21.62 22.09 21.63 21.99 21.65 21.90C21.68 21.82 21.69 21.76 21.70 21.73L20.93 21.73Z" fill="#ad8724"/><path d="M11.88 26.52L11.51 26.52L11.51 25.95C11.51 25.93 11.52 25.91 11.53 25.90C11.54 25.89 11.56 25.88 11.58 25.88L11.88 25.88C11.96 25.88 12.03 25.91 12.09 25.97C12.15 26.02 12.18 26.10 12.18 26.20C12.18 26.29 12.14 26.36 12.08 26.43C12.02 26.49 11.96 26.52 11.88 26.52L11.88 26.52ZM11.90 25.68L11.07 25.68L11.02 25.78L11.11 25.81C11.16 25.82 11.19 25.84 11.21 25.88C11.23 25.91 11.24 25.96 11.24 26.02L11.24 27.22C11.24 27.30 11.23 27.35 11.22 27.40C11.21 27.45 11.20 27.48 11.20 27.50L11.55 27.50C11.55 27.48 11.54 27.45 11.53 27.40C11.52 27.35 11.51 27.29 11.51 27.22L11.51 26.72L11.90 26.72C12.09 26.72 12.23 26.67 12.33 26.56C12.42 26.45 12.47 26.33 12.47 26.20C12.47 26.03 12.41 25.90 12.29 25.81C12.17 25.72 12.04 25.68 11.90 25.68Z" fill="#ad8724" fill-rule="evenodd"/><path d="M13.41 26.52L13.06 26.52L13.06 25.95C13.06 25.93 13.06 25.91 13.07 25.90C13.09 25.89 13.10 25.88 13.12 25.88L13.42 25.88C13.50 25.88 13.57 25.91 13.63 25.97C13.69 26.02 13.72 26.10 13.72 26.20C13.72 26.29 13.69 26.36 13.62 26.43C13.57 26.49 13.49 26.52 13.41 26.52L13.41 26.52ZM14.18 27.50L14.18 27.41C14.17 27.40 14.14 27.40 14.10 27.38C14.06 27.37 14.03 27.34 13.99 27.30L13.52 26.71C13.68 26.69 13.81 26.63 13.89 26.53C13.97 26.43 14.01 26.32 14.01 26.20C14.01 26.03 13.95 25.90 13.83 25.81C13.71 25.72 13.58 25.68 13.44 25.68L12.62 25.68L12.56 25.78L12.65 25.81C12.70 25.82 12.74 25.84 12.75 25.88C12.77 25.91 12.78 25.96 12.78 26.02L12.78 27.22C12.78 27.30 12.77 27.35 12.76 27.40C12.75 27.45 12.75 27.48 12.75 27.50L13.09 27.50C13.09 27.48 13.08 27.45 13.07 27.40C13.06 27.35 13.06 27.29 13.06 27.22L13.06 26.72C13.07 26.72 13.11 26.72 13.16 26.72C13.21 26.72 13.25 26.75 13.28 26.79L13.67 27.35C13.69 27.38 13.71 27.41 13.71 27.44C13.71 27.47 13.72 27.49 13.72 27.50L14.18 27.50Z" fill="#ad8724" fill-rule="evenodd"/><path d="M15.08 27.31C14.93 27.31 14.81 27.24 14.72 27.10C14.63 26.97 14.58 26.80 14.58 26.59C14.58 26.39 14.63 26.22 14.72 26.09C14.81 25.95 14.93 25.88 15.08 25.88C15.24 25.88 15.36 25.95 15.45 26.09C15.54 26.22 15.59 26.39 15.59 26.59C15.59 26.80 15.54 26.97 15.45 27.10C15.36 27.24 15.24 27.31 15.08 27.31L15.08 27.31ZM15.08 25.65C14.84 25.65 14.64 25.75 14.50 25.93C14.35 26.12 14.28 26.34 14.28 26.59C14.28 26.85 14.35 27.07 14.50 27.25C14.64 27.44 14.84 27.53 15.08 27.53C15.32 27.53 15.52 27.44 15.67 27.25C15.81 27.07 15.89 26.85 15.89 26.59C15.89 26.34 15.81 26.12 15.67 25.93C15.52 25.75 15.33 25.65 15.08 25.65Z" fill="#ad8724" fill-rule="evenodd"/><path d="M17.35 26.03L17.33 25.68L16.07 25.68L16.01 25.78L16.10 25.81C16.15 25.82 16.19 25.84 16.20 25.88C16.22 25.91 16.23 25.96 16.23 26.02L16.23 27.22C16.23 27.30 16.23 27.35 16.22 27.40C16.21 27.45 16.20 27.48 16.20 27.50L16.54 27.50C16.54 27.48 16.53 27.44 16.52 27.39C16.51 27.34 16.51 27.29 16.51 27.23L16.51 26.63L17 26.63C17.05 26.63 17.09 26.63 17.14 26.64C17.19 26.64 17.22 26.65 17.24 26.65L17.24 26.40C17.22 26.40 17.19 26.41 17.14 26.41C17.09 26.42 17.05 26.42 17 26.42L16.51 26.42L16.51 25.91C16.51 25.90 16.51 25.90 16.52 25.89C16.53 25.88 16.54 25.88 16.55 25.88L17.05 25.88C17.10 25.88 17.14 25.89 17.17 25.92C17.20 25.95 17.22 25.98 17.24 26.03L17.35 26.03Z" fill="#ad8724"/><path d="M18.91 27.15L18.80 27.15C18.78 27.20 18.75 27.23 18.72 27.26C18.68 27.28 18.64 27.30 18.58 27.30L18.11 27.30C18.07 27.30 18.05 27.29 18.03 27.27C18.01 27.25 18 27.23 18 27.19L18 26.63L18.50 26.63C18.54 26.63 18.59 26.63 18.63 26.64C18.68 26.64 18.72 26.65 18.73 26.65L18.73 26.40C18.71 26.40 18.68 26.41 18.63 26.41C18.59 26.42 18.54 26.42 18.50 26.42L18 26.42L18 25.91C18 25.90 18.01 25.90 18.01 25.89C18.02 25.88 18.03 25.88 18.04 25.88L18.54 25.88C18.60 25.88 18.64 25.89 18.67 25.92C18.69 25.95 18.72 25.98 18.74 26.03L18.85 26.03L18.82 25.68L17.56 25.68L17.51 25.78L17.60 25.81C17.65 25.82 17.68 25.84 17.70 25.88C17.72 25.91 17.72 25.96 17.72 26.02L17.72 27.22C17.72 27.30 17.72 27.35 17.71 27.40C17.70 27.45 17.69 27.48 17.69 27.50L18.89 27.50L18.91 27.15Z" fill="#ad8724"/><path d="M20.18 26.55C20.10 26.50 20.01 26.47 19.92 26.44C19.83 26.42 19.74 26.40 19.65 26.37C19.59 26.36 19.53 26.33 19.49 26.29C19.44 26.25 19.43 26.19 19.43 26.10C19.44 26.03 19.47 25.97 19.52 25.93C19.58 25.88 19.65 25.86 19.73 25.86C19.81 25.86 19.89 25.88 19.96 25.91C20.03 25.94 20.10 26 20.16 26.07L20.33 25.82C20.26 25.77 20.17 25.73 20.07 25.70C19.97 25.67 19.87 25.65 19.75 25.65C19.57 25.65 19.43 25.70 19.32 25.80C19.21 25.89 19.15 26.02 19.15 26.18C19.15 26.34 19.21 26.46 19.34 26.52C19.46 26.59 19.59 26.64 19.73 26.68C19.88 26.71 19.98 26.76 20.06 26.81C20.12 26.87 20.16 26.94 20.15 27.04C20.14 27.11 20.11 27.18 20.04 27.23C19.98 27.28 19.89 27.31 19.76 27.31C19.65 27.31 19.54 27.28 19.45 27.23C19.36 27.18 19.29 27.12 19.24 27.05L19.06 27.29C19.14 27.35 19.23 27.40 19.34 27.45C19.45 27.51 19.59 27.53 19.77 27.53C19.95 27.53 20.10 27.49 20.24 27.39C20.38 27.30 20.45 27.16 20.45 26.99C20.45 26.88 20.43 26.78 20.38 26.71C20.33 26.65 20.26 26.59 20.18 26.55Z" fill="#ad8724"/><path d="M21.69 26.55C21.61 26.50 21.52 26.47 21.43 26.44C21.34 26.42 21.25 26.40 21.16 26.37C21.09 26.36 21.04 26.33 21 26.29C20.95 26.25 20.93 26.19 20.94 26.10C20.94 26.03 20.98 25.97 21.03 25.93C21.09 25.88 21.16 25.86 21.24 25.86C21.32 25.86 21.40 25.88 21.47 25.91C21.53 25.94 21.60 26 21.67 26.07L21.84 25.82C21.76 25.77 21.68 25.73 21.58 25.70C21.48 25.67 21.37 25.65 21.25 25.65C21.08 25.65 20.94 25.70 20.82 25.80C20.72 25.89 20.66 26.02 20.66 26.18C20.66 26.34 20.72 26.46 20.84 26.52C20.97 26.59 21.10 26.64 21.24 26.68C21.38 26.71 21.49 26.76 21.56 26.81C21.63 26.87 21.66 26.94 21.65 27.04C21.65 27.11 21.61 27.18 21.55 27.23C21.49 27.28 21.40 27.31 21.27 27.31C21.16 27.31 21.05 27.28 20.96 27.23C20.86 27.18 20.79 27.12 20.74 27.05L20.57 27.29C20.64 27.35 20.74 27.40 20.84 27.45C20.95 27.51 21.10 27.53 21.27 27.53C21.45 27.53 21.61 27.49 21.75 27.39C21.88 27.30 21.95 27.16 21.96 26.99C21.96 26.88 21.94 26.78 21.88 26.71C21.83 26.65 21.77 26.59 21.69 26.55Z" fill="#ad8724"/><path d="M22.98 27.31C22.83 27.31 22.70 27.24 22.62 27.10C22.53 26.97 22.48 26.80 22.48 26.59C22.48 26.39 22.53 26.22 22.62 26.09C22.70 25.95 22.83 25.88 22.98 25.88C23.14 25.88 23.26 25.95 23.35 26.09C23.44 26.22 23.48 26.39 23.48 26.59C23.48 26.80 23.44 26.97 23.35 27.10C23.26 27.24 23.14 27.31 22.98 27.31L22.98 27.31ZM22.98 25.65C22.74 25.65 22.54 25.75 22.40 25.93C22.25 26.12 22.18 26.34 22.18 26.59C22.18 26.85 22.25 27.07 22.40 27.25C22.54 27.44 22.74 27.53 22.98 27.53C23.22 27.53 23.42 27.44 23.56 27.25C23.71 27.07 23.79 26.85 23.79 26.59C23.79 26.34 23.71 26.12 23.57 25.93C23.42 25.75 23.23 25.65 22.98 25.65Z" fill="#ad8724" fill-rule="evenodd"/><path d="M24.76 26.52L24.41 26.52L24.41 25.95C24.41 25.93 24.41 25.91 24.42 25.90C24.44 25.89 24.45 25.88 24.47 25.88L24.77 25.88C24.85 25.88 24.92 25.91 24.98 25.97C25.04 26.02 25.06 26.10 25.06 26.20C25.06 26.29 25.04 26.36 24.98 26.43C24.92 26.49 24.84 26.52 24.76 26.52L24.76 26.52ZM25.53 27.50L25.53 27.41C25.52 27.40 25.49 27.40 25.45 27.38C25.42 27.37 25.38 27.34 25.34 27.30L24.87 26.71C25.03 26.69 25.16 26.63 25.24 26.53C25.32 26.43 25.36 26.32 25.36 26.20C25.36 26.03 25.30 25.90 25.18 25.81C25.06 25.72 24.93 25.68 24.79 25.68L23.97 25.68L23.91 25.78L24 25.81C24.05 25.82 24.09 25.84 24.10 25.88C24.12 25.91 24.13 25.96 24.13 26.02L24.13 27.22C24.13 27.30 24.12 27.35 24.12 27.40C24.10 27.45 24.10 27.48 24.10 27.50L24.44 27.50C24.44 27.48 24.43 27.45 24.42 27.40C24.41 27.35 24.41 27.29 24.41 27.22L24.41 26.72C24.42 26.72 24.46 26.72 24.51 26.72C24.56 26.72 24.60 26.75 24.63 26.79L25.02 27.35C25.05 27.38 25.06 27.41 25.06 27.44C25.06 27.47 25.06 27.49 25.06 27.50L25.53 27.50Z" fill="#ad8724" fill-rule="evenodd"/><path d="M14.75 29.01L14.70 29.11L14.79 29.14C14.84 29.15 14.87 29.18 14.89 29.21C14.91 29.25 14.92 29.30 14.92 29.36L14.92 29.60C14.89 29.63 14.84 29.66 14.77 29.68C14.71 29.69 14.65 29.70 14.58 29.70C14.40 29.70 14.27 29.62 14.18 29.45C14.10 29.28 14.05 29.12 14.05 28.98C14.05 28.78 14.10 28.60 14.21 28.47C14.31 28.33 14.43 28.26 14.58 28.26C14.67 28.26 14.74 28.28 14.81 28.32C14.88 28.36 14.94 28.41 15 28.47L15.19 28.22C15.08 28.16 14.99 28.12 14.90 28.09C14.80 28.05 14.70 28.04 14.58 28.04C14.33 28.04 14.13 28.13 13.98 28.32C13.83 28.51 13.75 28.73 13.75 28.98C13.75 29.23 13.83 29.45 13.98 29.64C14.14 29.82 14.34 29.92 14.58 29.92C14.76 29.92 14.90 29.89 15 29.84C15.11 29.79 15.17 29.76 15.20 29.74L15.20 29.30C15.20 29.23 15.20 29.17 15.22 29.12C15.23 29.07 15.24 29.03 15.25 29.01L14.75 29.01Z" fill="#ad8724"/><path d="M16.32 28.90L15.97 28.90L15.97 28.34C15.97 28.31 15.97 28.30 15.98 28.29C15.99 28.27 16.01 28.27 16.03 28.27L16.32 28.27C16.41 28.27 16.48 28.29 16.54 28.35C16.60 28.41 16.62 28.48 16.62 28.58C16.62 28.67 16.59 28.75 16.54 28.81C16.47 28.87 16.40 28.90 16.32 28.90L16.32 28.90ZM17.09 29.88L17.09 29.79C17.07 29.79 17.05 29.78 17.01 29.77C16.97 29.75 16.94 29.73 16.90 29.68L16.43 29.10C16.59 29.08 16.72 29.02 16.80 28.92C16.88 28.82 16.92 28.71 16.92 28.58C16.92 28.41 16.86 28.28 16.74 28.19C16.62 28.11 16.49 28.06 16.35 28.06L15.53 28.06L15.47 28.17L15.56 28.19C15.61 28.20 15.65 28.23 15.66 28.26C15.68 28.30 15.69 28.35 15.69 28.41L15.69 29.61C15.69 29.68 15.68 29.74 15.67 29.78C15.66 29.83 15.66 29.86 15.65 29.88L16 29.88C16 29.86 15.99 29.83 15.98 29.78C15.97 29.73 15.97 29.67 15.97 29.60L15.97 29.11C15.98 29.10 16.02 29.10 16.07 29.11C16.12 29.11 16.16 29.13 16.19 29.17L16.58 29.73C16.60 29.76 16.62 29.79 16.62 29.82C16.62 29.85 16.62 29.87 16.62 29.88L17.09 29.88Z" fill="#ad8724" fill-rule="evenodd"/><path d="M18.10 29.69C17.94 29.69 17.82 29.63 17.73 29.49C17.64 29.35 17.60 29.18 17.60 28.98C17.60 28.78 17.64 28.61 17.73 28.47C17.82 28.33 17.94 28.26 18.10 28.26C18.25 28.26 18.38 28.33 18.47 28.47C18.56 28.61 18.60 28.78 18.60 28.98C18.60 29.18 18.56 29.35 18.47 29.49C18.38 29.63 18.25 29.69 18.10 29.69L18.10 29.69ZM18.10 28.04C17.85 28.04 17.66 28.13 17.51 28.32C17.37 28.50 17.29 28.72 17.29 28.98C17.29 29.23 17.37 29.45 17.51 29.64C17.66 29.82 17.85 29.92 18.10 29.92C18.34 29.92 18.53 29.82 18.68 29.64C18.83 29.45 18.90 29.23 18.90 28.98C18.90 28.72 18.83 28.50 18.68 28.32C18.54 28.13 18.34 28.04 18.10 28.04Z" fill="#ad8724" fill-rule="evenodd"/><path d="M20.29 28.06L20.24 28.16L20.32 28.19C20.37 28.20 20.39 28.22 20.40 28.27C20.41 28.31 20.42 28.36 20.42 28.41L20.42 29.29C20.42 29.40 20.38 29.50 20.31 29.57C20.25 29.65 20.15 29.69 20.03 29.69C19.90 29.69 19.81 29.65 19.74 29.58C19.67 29.51 19.63 29.40 19.63 29.27L19.63 28.35C19.63 28.28 19.64 28.22 19.66 28.17C19.67 28.12 19.68 28.08 19.69 28.06L19.19 28.06L19.13 28.17L19.22 28.19C19.27 28.21 19.31 28.23 19.32 28.26C19.34 28.30 19.35 28.35 19.35 28.41L19.35 29.30C19.35 29.49 19.42 29.65 19.55 29.76C19.69 29.86 19.84 29.92 20.01 29.92C20.19 29.92 20.34 29.86 20.47 29.75C20.60 29.64 20.67 29.49 20.67 29.30L20.67 28.34C20.67 28.27 20.67 28.21 20.69 28.16C20.70 28.11 20.71 28.08 20.71 28.06L20.29 28.06Z" fill="#ad8724"/><path d="M21.85 28.90L21.49 28.90L21.49 28.34C21.49 28.31 21.49 28.30 21.50 28.29C21.51 28.27 21.53 28.27 21.55 28.27L21.85 28.27C21.93 28.27 22 28.29 22.06 28.35C22.12 28.41 22.15 28.48 22.15 28.58C22.15 28.67 22.12 28.75 22.06 28.81C22 28.87 21.93 28.90 21.85 28.90L21.85 28.90ZM21.87 28.06L21.05 28.06L20.99 28.17L21.08 28.19C21.13 28.20 21.17 28.23 21.18 28.26C21.20 28.30 21.21 28.35 21.21 28.41L21.21 29.61C21.21 29.68 21.20 29.74 21.19 29.78C21.18 29.83 21.18 29.86 21.17 29.88L21.52 29.88C21.52 29.86 21.51 29.83 21.50 29.78C21.49 29.73 21.49 29.67 21.49 29.60L21.49 29.11L21.88 29.11C22.06 29.11 22.21 29.05 22.30 28.95C22.40 28.84 22.44 28.72 22.44 28.58C22.44 28.41 22.38 28.28 22.26 28.19C22.15 28.11 22.01 28.06 21.87 28.06Z" fill="#ad8724" fill-rule="evenodd"/><path d="M17.99 9.31C17.56 9.09 16.03 8.32 15.35 9.63C14.73 10.84 15.80 13.45 16.27 14.18C16.74 14.91 17.56 15.67 17.78 14.63C18.01 13.58 18.01 13.12 18.53 13.14C18.75 13.14 18.91 13.27 19.01 13.47C19.24 13.28 19.49 13.13 19.80 13.01C20.70 12.65 21.11 12.28 21.30 12.08C21.55 11.09 21.62 10.07 21.23 9.46C20.43 8.21 19.20 9.09 19 9.27C18.68 9.55 18.42 9.54 17.99 9.31Z" fill="#ffffff"/><path d="M18.07 7.93C18.70 7.76 19.18 7.31 19.41 6.75C18.93 6.38 18.29 6.23 17.66 6.40C17.03 6.57 16.56 7.02 16.33 7.58C16.81 7.95 17.44 8.10 18.07 7.93Z" fill="#ffffff"/><path d="M22.38 9.81C22.38 9.81 22.08 9.40 21.90 9.50C21.73 9.60 21.95 9.98 22.06 10.25C22.17 10.52 22.91 12.33 21.88 13.39C20.85 14.45 20.32 14.11 20.36 14.05C20.40 13.99 21.35 13.55 21.70 12.91C21.93 12.50 21.86 12.21 21.86 12.21C21.86 12.21 21.83 12.10 21.72 12.16C21.60 12.22 21.29 12.78 19.92 13.32C18.55 13.87 18.50 15 18.54 15.54C18.55 15.69 18.58 15.83 18.63 15.95C16.18 15.80 14.23 13.76 14.23 11.27C14.23 9.72 14.99 8.34 16.15 7.48C16.15 7.48 16.16 7.47 16.16 7.47C16.28 7.32 16.38 7.15 16.44 6.97C16.59 6.59 16.62 6.16 16.51 5.74C16.34 5.11 15.89 4.63 15.33 4.41C14.96 4.88 14.81 5.52 14.98 6.15C15.12 6.66 15.44 7.08 15.87 7.34C14.60 8.28 13.78 9.78 13.78 11.47C13.78 14.31 16.09 16.62 18.93 16.62C18.95 16.62 18.98 16.62 19.01 16.62L19.08 16.62C21.38 16.67 23.28 14.84 23.33 12.54C23.35 11.51 22.99 10.55 22.38 9.81Z" fill="#ffffff"/><path d="M36.89 22.06C36.04 20.95 34.49 21.89 34.26 22.08C33.92 22.37 33.67 22.44 33.35 22.04C32.86 21.42 31.14 20.86 30.49 22.16C30.05 23.03 30.42 23.79 30.86 24.94C30.90 25.05 30.94 25.16 30.98 25.26C31.05 25.32 31.13 25.37 31.23 25.39L33.33 25.78L34.65 26.02L35.80 26.23C35.93 26.25 36.06 26.22 36.15 26.15C36.22 26.03 36.28 25.90 36.34 25.77C36.98 24.38 37.63 23.03 36.89 22.06Z" fill="#ffffff"/><path d="M35.60 26.72L31.64 25.99C31.42 25.95 31.21 26.09 31.17 26.29C31.13 26.50 31.27 26.71 31.49 26.75L35.45 27.47C35.67 27.51 35.87 27.38 35.92 27.17C35.96 26.96 35.81 26.76 35.60 26.72Z" fill="#ffffff"/><path d="M35.34 28L31.90 27.36C31.68 27.32 31.47 27.46 31.43 27.67C31.39 27.88 31.53 28.08 31.75 28.12L35.19 28.76C35.40 28.80 35.61 28.66 35.65 28.45C35.69 28.24 35.55 28.04 35.34 28Z" fill="#ffffff"/><path d="M35.07 29.18L32.16 28.65C31.94 28.61 31.73 28.75 31.69 28.95C31.65 29.16 31.79 29.36 32.01 29.41L34.93 29.94C35.14 29.98 35.35 29.84 35.39 29.63C35.43 29.42 35.29 29.22 35.07 29.18Z" fill="#ffffff"/><path d="M34.61 30.36L32.63 30.01C32.41 29.98 32.20 30.11 32.16 30.32C32.12 30.53 32.26 30.73 32.48 30.77L34.46 31.12C34.67 31.16 34.88 31.02 34.92 30.81C34.97 30.60 34.82 30.40 34.61 30.36Z" fill="#ffffff"/><path d="M71.45 8.75C72.11 8.75 72.65 9.02 73.08 9.57C73.52 10.12 73.74 10.79 73.74 11.58C73.74 12.37 73.52 13.04 73.08 13.59C72.65 14.14 72.11 14.41 71.45 14.41C70.80 14.41 70.25 14.14 69.82 13.59C69.38 13.04 69.17 12.37 69.17 11.58C69.17 10.79 69.38 10.12 69.82 9.57C70.25 9.02 70.80 8.75 71.45 8.75L71.45 8.75ZM82.41 23L82.41 23L82.41 5.63L79.34 5.63L79.34 6.58L79.55 6.58C79.84 6.58 80.03 6.65 80.14 6.81C80.25 6.96 80.30 7.14 80.30 7.35L80.30 23L82.41 23L82.41 23ZM77.09 12.50L77.09 12.50L77.09 23L79.21 23L79.21 5.63L76.13 5.63L76.13 6.58L76.34 6.58C76.63 6.58 76.83 6.65 76.93 6.81C77.04 6.96 77.09 7.14 77.09 7.35L77.09 10.62L75.85 10.62C75.62 9.59 75.10 8.73 74.29 8.05C73.48 7.37 72.53 7.03 71.45 7.03C70.22 7.03 69.16 7.47 68.28 8.36C67.40 9.25 66.96 10.32 66.96 11.58C66.96 12.84 67.40 13.91 68.28 14.79C69.16 15.67 70.22 16.11 71.45 16.11C72.53 16.11 73.49 15.77 74.31 15.08C75.13 14.39 75.65 13.54 75.85 12.50L77.09 12.50Z" fill="currentColor" fill-rule="evenodd"/><path d="M99.75 23L99.75 5.63L96.38 5.63L96.38 6.58L96.75 6.58C97 6.58 97.19 6.67 97.32 6.84C97.44 7.02 97.51 7.20 97.51 7.39L97.51 23L99.75 23L99.75 23ZM87.36 11.84L87.36 11.84C87.36 11.01 87.62 10.28 88.14 9.65C88.66 9.01 89.28 8.69 90 8.69C90.75 8.69 91.38 9.02 91.87 9.67C92.37 10.33 92.62 11.06 92.62 11.88C92.62 12.71 92.37 13.44 91.87 14.08C91.36 14.72 90.73 15.03 89.98 15.03C89.24 15.03 88.61 14.71 88.11 14.05C87.61 13.40 87.36 12.66 87.36 11.84L87.36 11.84ZM90 7.03L90 7.03C88.63 7.03 87.46 7.50 86.50 8.43C85.53 9.36 85.05 10.50 85.05 11.84C85.05 13.18 85.53 14.31 86.50 15.25C87.46 16.19 88.63 16.66 90 16.66C91.38 16.66 92.55 16.19 93.51 15.25C94.46 14.31 94.94 13.18 94.94 11.84C94.94 10.50 94.46 9.36 93.51 8.43C92.55 7.50 91.38 7.03 90 7.03Z" fill="currentColor" fill-rule="evenodd"/><path d="M102.26 21.11L119.44 21.11L119.44 19.41L102.26 19.41L102.26 21.11L102.26 21.11ZM109.64 8.47L109.64 8.47L109.64 9.28C109.64 11.28 108.98 12.71 107.65 13.57C106.32 14.43 104.91 14.86 103.40 14.86C103.32 14.86 103.28 14.88 103.28 14.91C103.28 14.94 103.30 14.98 103.34 15.01L104.60 16.48C105.61 16.48 106.74 16.22 107.99 15.67C109.24 15.13 110.15 14.33 110.72 13.28C110.78 13.16 110.84 13.11 110.89 13.11C110.94 13.11 110.99 13.16 111.06 13.28C111.61 14.33 112.51 15.14 113.75 15.68C115 16.23 116.14 16.50 117.17 16.50L118.43 15.03C118.47 14.99 118.49 14.96 118.49 14.93C118.49 14.90 118.45 14.88 118.38 14.88C116.83 14.88 115.41 14.46 114.12 13.62C112.83 12.78 112.19 11.44 112.19 9.62L112.19 6.58L108.61 6.58L108.61 7.62L108.89 7.62C109.08 7.62 109.25 7.69 109.41 7.82C109.56 7.96 109.64 8.18 109.64 8.47Z" fill="currentColor" fill-rule="evenodd"/><path d="M128.34 8.55L128.34 5.66L125.04 5.66L125.04 6.59L125.35 6.59C125.45 6.59 125.56 6.64 125.67 6.75C125.78 6.86 125.83 7 125.83 7.17L125.83 8.55L122.36 8.55L122.36 10.30L125.83 10.30L125.83 10.97C125.83 12.95 125.34 14.47 124.36 15.53C123.38 16.58 122.48 17.16 121.66 17.27C121.61 17.28 121.57 17.30 121.56 17.33C121.55 17.35 121.56 17.38 121.60 17.42L122.90 18.70C123.51 18.70 124.27 18.34 125.18 17.62C126.08 16.90 126.67 16.13 126.95 15.34C126.98 15.26 127.03 15.22 127.09 15.22C127.15 15.22 127.20 15.26 127.22 15.34C127.56 16.13 128.17 16.90 129.05 17.62C129.93 18.34 130.68 18.70 131.28 18.70L132.57 17.42C132.60 17.38 132.61 17.35 132.61 17.33C132.61 17.30 132.58 17.28 132.52 17.27C131.69 17.16 130.79 16.58 129.81 15.53C128.83 14.47 128.34 12.95 128.34 10.97L128.34 10.30L131.82 10.30L131.82 8.55L128.34 8.55L128.34 8.55ZM136.75 23.24L136.75 23.24L136.75 5.47L133.29 5.47L133.29 6.43L133.68 6.43C133.93 6.43 134.12 6.52 134.25 6.70C134.38 6.88 134.45 7.07 134.45 7.26L134.45 23.24L136.75 23.24Z" fill="currentColor" fill-rule="evenodd"/><path d="M147.63 8.83L147.63 10.95C147.63 11.94 147.57 12.80 147.46 13.52C147.34 14.24 147.13 14.87 146.80 15.39L149.02 15.39C149.32 14.97 149.55 14.42 149.71 13.73C149.87 13.05 149.95 12.19 149.95 11.16L149.95 6.91C149.95 6.85 149.94 6.80 149.91 6.77C149.89 6.74 149.84 6.72 149.78 6.72L140.23 6.72L140.23 8.46L147.25 8.46C147.40 8.46 147.50 8.48 147.56 8.54C147.61 8.59 147.63 8.68 147.63 8.83L147.63 8.83ZM152.17 16.34L152.17 16.34L152.17 7.26C152.17 7.07 152.11 6.88 151.98 6.70C151.85 6.52 151.66 6.43 151.40 6.43L151.01 6.43L151.01 5.47L154.49 5.47L154.49 11.65L157 11.65L157 13.39L154.49 13.39L154.49 23.24L152.17 23.24L152.17 18.12C151.80 18.32 151.35 18.46 150.83 18.51C150.31 18.57 149.61 18.60 148.73 18.60L139.42 18.60L139.42 16.86L143 16.86L143 13.13C143 12.92 142.94 12.74 142.81 12.60C142.69 12.47 142.53 12.40 142.32 12.40L142.01 12.40L142.01 11.45L145.31 11.45L145.31 16.86L149.51 16.86C150.18 16.86 150.72 16.82 151.14 16.73C151.56 16.64 151.90 16.51 152.17 16.34Z" fill="currentColor" fill-rule="evenodd"/><path d="M97.84 33.10L97.84 32.84C97.80 32.83 97.73 32.79 97.63 32.72C97.53 32.66 97.44 32.53 97.36 32.32L95.63 27.89C95.58 27.74 95.54 27.59 95.52 27.46C95.50 27.33 95.49 27.24 95.49 27.19L94.33 27.19L94.17 27.52L94.43 27.58C94.52 27.61 94.59 27.67 94.63 27.78C94.68 27.88 94.67 28.01 94.61 28.16L92.99 32.27C92.89 32.51 92.80 32.66 92.71 32.73C92.62 32.80 92.55 32.84 92.51 32.85L92.51 33.10L93.63 33.10C93.62 33.06 93.62 32.98 93.61 32.87C93.60 32.76 93.61 32.65 93.65 32.55L94.14 31.30L96 31.30L96.44 32.50C96.49 32.63 96.50 32.75 96.50 32.86C96.49 32.97 96.49 33.05 96.47 33.10L97.84 33.10L97.84 33.10ZM95.75 30.64L95.75 30.64L94.40 30.64L95.09 28.86L95.75 30.64L95.75 30.64ZM97.80 30.17L97.80 30.17C97.80 29.35 98.05 28.63 98.55 28.03C99.05 27.42 99.69 27.11 100.49 27.11C100.87 27.11 101.22 27.18 101.55 27.32C101.88 27.46 102.17 27.61 102.43 27.77L101.84 28.55C101.66 28.35 101.46 28.18 101.25 28.04C101.04 27.91 100.78 27.84 100.49 27.84C100.02 27.84 99.62 28.06 99.29 28.51C98.95 28.96 98.79 29.51 98.79 30.17C98.79 30.65 98.94 31.15 99.23 31.67C99.53 32.20 99.97 32.46 100.54 32.46C100.81 32.46 101.07 32.41 101.33 32.30C101.58 32.20 101.80 32.05 101.99 31.86L102.43 32.58C102.13 32.79 101.83 32.95 101.53 33.05C101.23 33.15 100.88 33.21 100.49 33.21C99.70 33.21 99.05 32.91 98.55 32.31C98.05 31.70 97.80 31 97.80 30.17L97.80 30.17ZM107.28 31.96L107.28 31.96L106.91 31.96C106.85 32.13 106.76 32.25 106.66 32.33C106.55 32.41 106.39 32.45 106.19 32.45L104.68 32.45C104.56 32.45 104.47 32.42 104.42 32.36C104.36 32.31 104.34 32.22 104.34 32.10L104.34 30.27L105.93 30.27C106.08 30.27 106.23 30.28 106.38 30.31C106.54 30.32 106.64 30.34 106.70 30.35L106.70 29.54C106.64 29.54 106.53 29.56 106.37 29.58C106.22 29.60 106.07 29.62 105.93 29.62L104.34 29.62L104.34 27.96C104.34 27.93 104.35 27.90 104.37 27.88C104.39 27.85 104.42 27.84 104.45 27.84L106.09 27.84C106.26 27.84 106.39 27.89 106.48 27.97C106.57 28.06 106.65 28.19 106.71 28.34L107.07 28.34L107 27.19L102.90 27.19L102.72 27.53L103.01 27.61C103.18 27.65 103.29 27.73 103.35 27.84C103.40 27.96 103.43 28.12 103.43 28.32L103.43 32.21C103.43 32.45 103.41 32.64 103.38 32.78C103.35 32.93 103.33 33.04 103.32 33.10L107.20 33.10L107.28 31.96Z" fill="currentColor" fill-rule="evenodd"/><path d="M112.59 27.19L109.98 27.19L109.80 27.53L110.09 27.61C110.25 27.65 110.36 27.73 110.42 27.84C110.47 27.96 110.50 28.12 110.50 28.32L110.50 32.21C110.50 32.45 110.48 32.64 110.45 32.78C110.42 32.93 110.40 33.04 110.39 33.10L112.58 33.10C113.40 33.10 114.04 32.82 114.50 32.25C114.97 31.68 115.20 30.99 115.20 30.17C115.20 29.34 114.96 28.64 114.49 28.06C114.02 27.48 113.38 27.19 112.59 27.19L112.59 27.19ZM112.49 32.44L112.49 32.44L111.41 32.44L111.41 27.95C111.41 27.91 111.42 27.88 111.44 27.87C111.46 27.85 111.49 27.84 111.53 27.84L112.56 27.84C113.06 27.84 113.47 28.06 113.78 28.51C114.08 28.96 114.23 29.51 114.23 30.17C114.23 30.85 114.08 31.39 113.76 31.81C113.44 32.23 113.02 32.44 112.49 32.44L112.49 32.44ZM117.80 29.09L117.80 29.09C117.25 29.09 116.78 29.29 116.37 29.68C115.96 30.07 115.76 30.55 115.76 31.12C115.76 31.75 115.96 32.25 116.37 32.63C116.78 33 117.25 33.19 117.78 33.19C118.15 33.19 118.47 33.14 118.75 33.03C119.03 32.93 119.26 32.81 119.44 32.66L119.07 31.98C118.95 32.12 118.79 32.25 118.58 32.36C118.36 32.46 118.13 32.52 117.89 32.52C117.60 32.52 117.35 32.41 117.15 32.19C116.94 31.98 116.82 31.73 116.77 31.45L119.26 31.45C119.38 31.45 119.48 31.42 119.56 31.35C119.64 31.29 119.68 31.20 119.68 31.07C119.68 30.40 119.48 29.91 119.09 29.58C118.70 29.26 118.28 29.09 117.80 29.09L117.80 29.09ZM118.53 30.80L118.53 30.80L116.78 30.80C116.82 30.51 116.93 30.27 117.11 30.07C117.29 29.87 117.52 29.77 117.79 29.77C118.05 29.77 118.27 29.86 118.45 30.03C118.63 30.21 118.72 30.40 118.72 30.63C118.72 30.68 118.70 30.72 118.68 30.75C118.65 30.78 118.60 30.80 118.53 30.80L118.53 30.80ZM124.11 33.10L124.11 33.10C124.10 33.06 124.09 32.97 124.06 32.86C124.03 32.74 124.01 32.59 124.01 32.42L124.01 30.92C124.01 30.40 123.89 29.98 123.63 29.65C123.38 29.33 122.98 29.16 122.44 29.16C122.28 29.16 122.12 29.19 121.94 29.25C121.76 29.31 121.59 29.42 121.43 29.56C121.44 29.51 121.45 29.43 121.47 29.32C121.48 29.21 121.49 29.14 121.50 29.12L120.12 29.28L119.99 29.65L120.23 29.65C120.33 29.65 120.40 29.68 120.45 29.74C120.50 29.81 120.52 29.90 120.52 30.02L120.52 32.42C120.52 32.59 120.51 32.74 120.48 32.86C120.46 32.97 120.44 33.06 120.43 33.10L121.50 33.10C121.49 33.06 121.47 32.97 121.44 32.86C121.42 32.74 121.40 32.59 121.40 32.42L121.40 30.82C121.40 30.54 121.51 30.32 121.73 30.15C121.95 29.98 122.18 29.91 122.41 29.92C122.69 29.95 122.88 30.05 122.98 30.23C123.08 30.41 123.13 30.65 123.13 30.94L123.13 32.42C123.13 32.59 123.12 32.74 123.09 32.86C123.07 32.97 123.05 33.06 123.04 33.10L124.11 33.10L124.11 33.10ZM126.97 32.34L126.97 32.34C126.87 32.39 126.77 32.43 126.65 32.46C126.54 32.48 126.44 32.48 126.36 32.46C126.27 32.43 126.20 32.38 126.15 32.30C126.10 32.22 126.07 32.11 126.07 31.97L126.07 29.87L126.98 29.87L126.98 29.21L126.07 29.21L126.07 28.84C126.07 28.67 126.09 28.50 126.13 28.34C126.17 28.17 126.20 28.06 126.22 28L124.80 28.16L124.65 28.53L124.89 28.53C124.99 28.53 125.07 28.56 125.12 28.62C125.16 28.68 125.18 28.78 125.18 28.90L125.18 29.21L124.55 29.21L124.55 29.87L125.18 29.87L125.18 32.04C125.18 32.40 125.29 32.68 125.50 32.87C125.70 33.06 125.94 33.17 126.21 33.17C126.39 33.18 126.55 33.16 126.68 33.13C126.82 33.09 126.94 33.06 127.05 33.02L126.97 32.34L126.97 32.34ZM130.41 29.15L130.41 29.15L130.34 29.51C130.21 29.38 130.05 29.28 129.85 29.22C129.66 29.16 129.48 29.13 129.32 29.13C128.81 29.13 128.35 29.33 127.97 29.72C127.58 30.12 127.39 30.60 127.39 31.16C127.39 31.73 127.57 32.21 127.93 32.59C128.29 32.98 128.74 33.18 129.26 33.19C129.49 33.19 129.70 33.17 129.90 33.10C130.09 33.04 130.26 32.95 130.41 32.82L130.41 33.10L131.37 33.10C131.37 33.04 131.35 32.94 131.33 32.79C131.31 32.65 131.30 32.51 131.30 32.36L131.30 29.97C131.30 29.80 131.32 29.64 131.36 29.48C131.40 29.33 131.43 29.22 131.45 29.15L130.41 29.15L130.41 29.15ZM130.41 31.92L130.41 31.92C130.27 32.11 130.11 32.25 129.92 32.34C129.74 32.44 129.55 32.48 129.37 32.48C129.09 32.46 128.85 32.34 128.66 32.10C128.46 31.87 128.36 31.56 128.36 31.17C128.36 30.74 128.47 30.40 128.69 30.18C128.92 29.95 129.15 29.84 129.41 29.84C129.61 29.84 129.81 29.91 130 30.05C130.19 30.19 130.33 30.38 130.41 30.61L130.41 31.92L130.41 31.92ZM132.07 27.28L132.07 27.28L131.93 27.65L132.17 27.65C132.27 27.65 132.35 27.68 132.39 27.75C132.44 27.81 132.46 27.90 132.46 28.02L132.46 32.42C132.46 32.59 132.45 32.74 132.42 32.86C132.40 32.97 132.38 33.06 132.37 33.10L133.44 33.10C133.43 33.06 133.41 32.97 133.38 32.86C133.36 32.74 133.35 32.59 133.35 32.42L133.35 27.95C133.35 27.79 133.37 27.63 133.41 27.46C133.44 27.29 133.47 27.18 133.49 27.12L132.07 27.28Z" fill="currentColor" fill-rule="evenodd"/><path d="M136.13 30.17C136.13 31 136.38 31.70 136.88 32.31C137.38 32.91 138.03 33.21 138.82 33.21C139.21 33.21 139.55 33.15 139.86 33.05C140.16 32.95 140.46 32.79 140.76 32.58L140.32 31.86C140.13 32.05 139.91 32.20 139.66 32.30C139.40 32.41 139.14 32.46 138.86 32.46C138.29 32.46 137.86 32.20 137.56 31.67C137.26 31.15 137.12 30.65 137.12 30.17C137.12 29.51 137.28 28.96 137.61 28.51C137.94 28.06 138.34 27.84 138.81 27.84C139.11 27.84 139.36 27.91 139.57 28.04C139.79 28.18 139.98 28.35 140.17 28.55L140.76 27.77C140.50 27.61 140.21 27.46 139.88 27.32C139.55 27.18 139.19 27.11 138.81 27.11C138.02 27.11 137.37 27.42 136.88 28.03C136.38 28.63 136.13 29.35 136.13 30.17L136.13 30.17ZM141.27 27.28L141.27 27.28L141.14 27.65L141.38 27.65C141.48 27.65 141.55 27.68 141.60 27.75C141.65 27.81 141.67 27.90 141.67 28.02L141.67 32.42C141.67 32.59 141.65 32.74 141.63 32.86C141.60 32.97 141.58 33.06 141.57 33.10L142.64 33.10C142.63 33.06 142.61 32.97 142.59 32.86C142.56 32.74 142.55 32.59 142.55 32.42L142.55 27.95C142.55 27.79 142.57 27.63 142.61 27.46C142.65 27.29 142.68 27.18 142.69 27.12L141.27 27.28L141.27 27.28ZM144.11 27.22L144.11 27.22C143.94 27.22 143.78 27.29 143.66 27.41C143.53 27.54 143.47 27.69 143.47 27.86C143.47 28.03 143.53 28.18 143.66 28.30C143.78 28.43 143.94 28.49 144.11 28.49C144.28 28.49 144.43 28.43 144.56 28.30C144.68 28.18 144.75 28.03 144.75 27.86C144.75 27.69 144.68 27.54 144.56 27.41C144.43 27.29 144.28 27.22 144.11 27.22L144.11 27.22ZM143.33 29.28L143.33 29.28L143.19 29.65L143.44 29.65C143.54 29.65 143.61 29.68 143.66 29.74C143.70 29.81 143.73 29.90 143.73 30.02L143.73 32.42C143.73 32.59 143.71 32.74 143.69 32.86C143.66 32.97 143.64 33.06 143.63 33.10L144.71 33.10C144.70 33.06 144.68 32.97 144.66 32.86C144.63 32.74 144.62 32.59 144.62 32.42L144.62 29.95C144.62 29.79 144.64 29.62 144.67 29.46C144.71 29.29 144.74 29.18 144.75 29.12L143.33 29.28L143.33 29.28ZM149.38 33.10L149.38 33.10C149.38 33.06 149.36 32.97 149.33 32.86C149.30 32.74 149.29 32.59 149.29 32.42L149.29 30.92C149.29 30.40 149.16 29.98 148.91 29.65C148.65 29.33 148.26 29.16 147.71 29.16C147.56 29.16 147.39 29.19 147.22 29.25C147.04 29.31 146.87 29.42 146.70 29.56C146.71 29.51 146.73 29.43 146.74 29.32C146.76 29.21 146.77 29.14 146.77 29.12L145.40 29.28L145.26 29.65L145.50 29.65C145.60 29.65 145.68 29.68 145.72 29.74C145.77 29.81 145.79 29.90 145.79 30.02L145.79 32.42C145.79 32.59 145.78 32.74 145.76 32.86C145.73 32.97 145.71 33.06 145.70 33.10L146.77 33.10C146.76 33.06 146.74 32.97 146.71 32.86C146.69 32.74 146.68 32.59 146.68 32.42L146.68 30.82C146.68 30.54 146.79 30.32 147.01 30.15C147.23 29.98 147.45 29.91 147.68 29.92C147.96 29.95 148.16 30.05 148.26 30.23C148.36 30.41 148.41 30.65 148.41 30.94L148.41 32.42C148.41 32.59 148.40 32.74 148.37 32.86C148.34 32.97 148.32 33.06 148.31 33.10L149.38 33.10L149.38 33.10ZM150.82 27.22L150.82 27.22C150.64 27.22 150.49 27.29 150.36 27.41C150.24 27.54 150.18 27.69 150.18 27.86C150.18 28.03 150.24 28.18 150.36 28.30C150.49 28.43 150.64 28.49 150.82 28.49C150.99 28.49 151.14 28.43 151.26 28.30C151.39 28.18 151.45 28.03 151.45 27.86C151.45 27.69 151.39 27.54 151.26 27.41C151.14 27.29 150.99 27.22 150.82 27.22L150.82 27.22ZM150.04 29.28L150.04 29.28L149.90 29.65L150.14 29.65C150.24 29.65 150.32 29.68 150.36 29.74C150.41 29.81 150.43 29.90 150.43 30.02L150.43 32.42C150.43 32.59 150.42 32.74 150.39 32.86C150.37 32.97 150.35 33.06 150.34 33.10L151.42 33.10C151.41 33.06 151.39 32.97 151.36 32.86C151.33 32.74 151.32 32.59 151.32 32.42L151.32 29.95C151.32 29.79 151.34 29.62 151.38 29.46C151.42 29.29 151.44 29.18 151.46 29.12L150.04 29.28L150.04 29.28ZM152.21 31.10L152.21 31.10C152.21 31.74 152.41 32.25 152.81 32.62C153.21 33 153.69 33.19 154.24 33.19C154.55 33.19 154.81 33.15 155.02 33.08C155.22 33 155.42 32.92 155.59 32.83L155.23 32.07C155.07 32.22 154.91 32.32 154.75 32.39C154.59 32.45 154.41 32.49 154.22 32.49C153.93 32.49 153.68 32.36 153.48 32.10C153.28 31.84 153.19 31.51 153.19 31.11C153.19 30.78 153.28 30.49 153.47 30.22C153.66 29.96 153.91 29.83 154.22 29.83C154.37 29.83 154.51 29.86 154.67 29.92C154.82 29.99 154.95 30.10 155.06 30.25L155.60 29.52C155.50 29.47 155.41 29.42 155.31 29.37C155.21 29.33 155.11 29.29 155.01 29.25C154.90 29.21 154.78 29.18 154.65 29.16C154.53 29.14 154.39 29.13 154.24 29.13C153.70 29.13 153.23 29.31 152.82 29.67C152.41 30.03 152.21 30.50 152.21 31.10Z" fill="currentColor" fill-rule="evenodd"/><path d="M60.61 9.45C59.79 9.45 59.14 9.31 58.67 9.02C58.21 8.73 57.98 8.34 57.98 7.85C57.98 7.37 58.21 6.98 58.69 6.68C59.16 6.38 59.81 6.23 60.61 6.23C61.42 6.23 62.06 6.38 62.54 6.68C63.01 6.98 63.25 7.37 63.25 7.85C63.25 8.34 63.01 8.72 62.54 9.02C62.07 9.31 61.43 9.45 60.61 9.45ZM60.61 7.06C60.09 7.06 59.69 7.13 59.42 7.28C59.15 7.43 59.01 7.62 59.01 7.85C59.01 8.09 59.15 8.28 59.43 8.42C59.70 8.55 60.10 8.62 60.61 8.62C61.13 8.62 61.52 8.55 61.80 8.42C62.07 8.28 62.21 8.09 62.21 7.85C62.21 7.62 62.07 7.43 61.80 7.28C61.53 7.13 61.13 7.06 60.61 7.06ZM61.12 10.85L61.12 12.14L60.10 12.14L60.10 10.85L56.99 10.85L56.99 10L64.24 10L64.24 10.85L61.12 10.85ZM58.05 13.53L58.05 11.34L59.07 11.34L59.07 12.68L63.27 12.68L63.27 13.53L58.05 13.53Z" fill="currentColor"/><path d="M63.13 18.70L63.13 16.88L61.71 16.88L61.71 16.10L63.13 16.10L63.13 14.39L64.09 14.39L64.09 18.70L63.13 18.70ZM61.60 18.58C60.85 18.21 60.30 17.76 59.92 17.21C59.78 17.49 59.54 17.80 59.19 18.13C58.85 18.46 58.52 18.69 58.21 18.84L57.52 18.15C58.04 17.96 58.49 17.64 58.85 17.20C59.22 16.77 59.40 16.32 59.40 15.85L59.40 15.55L57.85 15.55L57.85 14.73L61.90 14.73L61.90 15.55L60.38 15.55L60.38 15.82C60.38 16.27 60.55 16.67 60.89 17.03C61.24 17.39 61.68 17.66 62.22 17.84L61.60 18.58ZM61.72 21.89C60.94 21.89 60.33 21.75 59.89 21.46C59.46 21.17 59.24 20.79 59.24 20.33C59.24 19.87 59.46 19.49 59.90 19.20C60.33 18.91 60.94 18.76 61.72 18.76C62.49 18.76 63.10 18.91 63.54 19.20C63.98 19.49 64.20 19.87 64.20 20.33C64.20 20.79 63.98 21.17 63.54 21.46C63.11 21.75 62.50 21.89 61.72 21.89ZM61.72 19.57C61.22 19.57 60.85 19.64 60.60 19.78C60.36 19.92 60.23 20.10 60.23 20.33C60.23 20.55 60.36 20.74 60.60 20.88C60.85 21.02 61.22 21.09 61.72 21.09C62.21 21.09 62.58 21.02 62.83 20.88C63.09 20.74 63.21 20.56 63.21 20.33C63.21 20.10 63.09 19.92 62.84 19.78C62.59 19.64 62.22 19.57 61.72 19.57Z" fill="currentColor"/><path d="M62.75 30.73C62.75 32.45 61.94 33.30 60.32 33.30C58.77 33.30 57.99 32.48 57.99 30.83L57.99 27.10L59 27.10L59 30.62C59 31.82 59.47 32.42 60.40 32.42C61.29 32.42 61.74 31.84 61.74 30.69L61.74 27.10L62.75 27.10L62.75 30.73ZM67.96 33.20L66.97 33.20L66.97 30.75C66.97 29.93 66.68 29.52 66.11 29.52C65.81 29.52 65.56 29.64 65.36 29.86C65.17 30.09 65.07 30.37 65.07 30.72L65.07 33.20L64.08 33.20L64.08 28.84L65.07 28.84L65.07 29.57L65.09 29.57C65.41 29.02 65.88 28.74 66.50 28.74C66.97 28.74 67.33 28.90 67.58 29.20C67.83 29.51 67.96 29.96 67.96 30.54L67.96 33.20ZM70.15 33.02C70.15 33.73 70 34.28 69.69 34.67C69.39 35.06 68.97 35.25 68.41 35.25C68.20 35.25 68 35.21 67.80 35.11L67.80 34.27C67.99 34.40 68.16 34.46 68.32 34.46C68.88 34.46 69.16 33.97 69.16 32.99L69.16 28.84L70.15 28.84L70.15 33.02ZM69.66 27.93C69.50 27.93 69.36 27.88 69.25 27.77C69.13 27.67 69.07 27.53 69.07 27.37C69.07 27.21 69.13 27.08 69.25 26.97C69.36 26.86 69.50 26.81 69.66 26.81C69.83 26.81 69.97 26.86 70.08 26.97C70.20 27.08 70.26 27.21 70.26 27.37C70.26 27.53 70.20 27.66 70.08 27.77C69.97 27.88 69.83 27.93 69.66 27.93ZM75.12 31.29L72.15 31.29C72.17 31.69 72.29 32 72.53 32.22C72.76 32.44 73.09 32.55 73.50 32.55C73.97 32.55 74.39 32.41 74.78 32.13L74.78 32.93C74.39 33.18 73.86 33.30 73.21 33.30C72.57 33.30 72.07 33.10 71.70 32.71C71.34 32.31 71.16 31.76 71.16 31.04C71.16 30.36 71.36 29.81 71.76 29.38C72.16 28.96 72.66 28.74 73.25 28.74C73.85 28.74 74.31 28.93 74.63 29.32C74.96 29.70 75.12 30.23 75.12 30.91L75.12 31.29ZM74.17 30.59C74.17 30.24 74.08 29.96 73.92 29.77C73.76 29.57 73.53 29.47 73.24 29.47C72.95 29.47 72.72 29.57 72.52 29.78C72.32 29.99 72.20 30.26 72.15 30.59L74.17 30.59ZM78 33.30C77.32 33.30 76.79 33.10 76.38 32.69C75.98 32.29 75.78 31.75 75.78 31.07C75.78 30.34 75.99 29.77 76.41 29.36C76.83 28.95 77.39 28.74 78.10 28.74C78.78 28.74 79.31 28.94 79.69 29.34C80.07 29.74 80.26 30.30 80.26 31C80.26 31.70 80.06 32.26 79.65 32.68C79.24 33.09 78.69 33.30 78 33.30ZM78.04 29.53C77.66 29.53 77.35 29.66 77.13 29.93C76.90 30.20 76.79 30.57 76.79 31.05C76.79 31.50 76.90 31.86 77.13 32.13C77.36 32.39 77.66 32.52 78.04 32.52C78.43 32.52 78.73 32.39 78.94 32.13C79.15 31.87 79.25 31.51 79.25 31.03C79.25 30.55 79.15 30.18 78.94 29.92C78.73 29.66 78.43 29.53 78.04 29.53ZM85.15 33.20L84.16 33.20L84.16 30.75C84.16 29.93 83.87 29.52 83.30 29.52C83 29.52 82.75 29.64 82.55 29.86C82.36 30.09 82.26 30.37 82.26 30.72L82.26 33.20L81.27 33.20L81.27 28.84L82.26 28.84L82.26 29.57L82.28 29.57C82.60 29.02 83.07 28.74 83.69 28.74C84.16 28.74 84.52 28.90 84.77 29.20C85.02 29.51 85.15 29.96 85.15 30.54L85.15 33.20ZM90.31 32.85C90.31 34.45 89.51 35.25 87.90 35.25C87.34 35.25 86.84 35.16 86.42 34.97L86.42 34.06C86.89 34.34 87.35 34.47 87.78 34.47C88.81 34.47 89.33 33.96 89.33 32.94L89.33 32.47L89.31 32.47C88.99 33.02 88.49 33.30 87.84 33.30C87.31 33.30 86.88 33.11 86.56 32.72C86.23 32.34 86.07 31.82 86.07 31.16C86.07 30.42 86.24 29.83 86.59 29.40C86.94 28.96 87.42 28.74 88.03 28.74C88.61 28.74 89.03 28.98 89.31 29.45L89.33 29.45L89.33 28.84L90.31 28.84L90.31 32.85ZM89.34 31.20L89.34 30.64C89.34 30.33 89.24 30.07 89.03 29.85C88.83 29.64 88.58 29.53 88.27 29.53C87.90 29.53 87.61 29.67 87.39 29.94C87.18 30.22 87.08 30.61 87.08 31.10C87.08 31.53 87.18 31.87 87.38 32.13C87.58 32.39 87.85 32.52 88.19 32.52C88.53 32.52 88.80 32.39 89.02 32.15C89.23 31.90 89.34 31.59 89.34 31.20Z" fill="currentColor"/></symbol>
+</defs></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="mol" viewBox="0 0 60 100"><path d="M6 22C4 8 16 2 30 6 44 2 56 8 54 22 53 34 50 40 48 46L44 92C43 98 37 98 36 92L32 58H28L24 92C23 98 17 98 16 92L12 46C10 40 7 34 6 22Z" fill="#fff" stroke="#9aa9c4" stroke-width="2.2" stroke-linejoin="round"/><path d="M14 20c5 3 11 3 16 0 5 3 11 3 16 0" fill="none" stroke="#d3dbe8" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="wis" viewBox="0 0 60 100"><path d="M6 22C4 8 16 2 30 6 44 2 56 8 54 22 53 34 50 40 48 46L44 92C43 98 37 98 36 92L32 58H28L24 92C23 98 17 98 16 92L12 46C10 40 7 34 6 22Z" fill="#fff8e6" stroke="#d99a1e" stroke-width="2.6" stroke-linejoin="round"/><path d="M14 20c5 3 11 3 16 0 5 3 11 3 16 0" fill="none" stroke="#f0d49a" stroke-width="2" stroke-linecap="round"/></symbol>
+  <clipPath id="jawclip"><rect width="300" height="210"/></clipPath>
+  <g id="jaw"><path d="M0 92H300V210H0Z" fill="#f3e2d1"/><path d="M0 72Q75 62 150 70T300 72V98Q225 90 150 96T0 98Z" fill="#f2a9ae"/><path d="M0 198C100 188 200 196 300 184" fill="none" stroke="#e2b13c" stroke-width="7" stroke-linecap="round"/><use href="#mol" x="-52" y="18" width="86" height="143"/><use href="#mol" x="44" y="18" width="86" height="143"/></g>
+</defs></svg>
+<header id="hd">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="운정에이스치과 홈"><svg viewBox="0 0 157.6 39.7" aria-hidden="true"><use href="#logo"/></svg></a>
+    <a class="status" id="status" href="hours.html"><i></i><span>진료시간 안내</span></a>
+    <nav aria-label="주 메뉴" style="margin-left:auto;height:100%"><ul id="gnb"></ul></nav>
+    <a class="tel" href="tel:031-945-7528">전화 상담 · 예약<b>031-945-7528</b></a>
+    <a class="tels" href="tel:031-945-7528" aria-label="전화 031-945-7528"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>전화</span><b>031-945-7528</b></a>
+    <a class="btn p rsv" href="https://m.booking.naver.com/booking/16/bizes/1769851/items/8183547?area=bmp&amp;lang=ko&amp;map-search=1&amp;service-target=map-pc&amp;theme=place" target="_blank" rel="noopener">예약하기</a>
+    <button class="mbtn" id="mbtn" type="button" aria-label="전체 메뉴 열기" aria-controls="drawer"><span></span></button>
+  </div>
+  <nav class="mnav" aria-label="모바일 주 메뉴"><div class="wrap" id="mnav"></div></nav>
+</header>
+<div id="drawer" aria-hidden="true">
+  <div class="top"><span class="serif" style="font-size:22px;font-weight:800">운정에이스치과</span><button class="x" id="dx" type="button" aria-label="메뉴 닫기">×</button></div>
+  <div id="dnav"></div>
+  <div class="dc">
+    <a class="btn g" href="tel:031-945-7528">전화 상담 031-945-7528</a>
+    <a class="btn" style="border-color:rgba(255,255,255,.4);color:#fff" href="https://m.booking.naver.com/booking/16/bizes/1769851/items/8183547?area=bmp&amp;lang=ko&amp;map-search=1&amp;service-target=map-pc&amp;theme=place" target="_blank" rel="noopener">네이버 예약</a>
+  </div>
+</div>
+
+<div class="pops" id="pops" aria-label="알림 팝업" hidden>
+  <div class="in">
+    <div class="pop" id="pop-main" role="dialog" aria-label="진료 안내" hidden>
+      <div class="pop-body">
+        <div class="hol" data-until="2026-12-26">
+          <p class="date">12.25</p>
+          <div><span class="bd">휴진 안내</span><p><b>12월 25일(금) 성탄절</b><br>당일만 휴진합니다.<br>12월 26일(토)부터 정상 진료합니다.</p></div>
+        </div>
+        <a class="hrs" href="#hours">
+          <h3>진료시간 안내</h3>
+          <table>
+            <tr><th>월화목금</th><td>오전 09:30 ~ 오후 06:30</td></tr>
+            <tr class="ng"><th>수요일</th><td>오후 02:00 ~ 오후 08:30</td></tr>
+            <tr><th>토요일</th><td>오전 09:30 ~ 오후 02:00</td></tr>
+            <tr><th>점　심</th><td>오후 01:00 ~ 오후 02:00 <small>(월화목금)</small></td></tr>
+          </table>
+          <p class="note">수요일 오전은 휴진합니다. 토요일은 점심시간 없이 진료합니다.<br>일요일·공휴일 휴진</p>
+          <p class="tel">031-945-7528</p>
+        </a>
+      </div>
+      <div class="pop-foot"><button class="today" type="button">오늘 하루 보지 않기</button><button class="x" type="button">닫기 ×</button></div>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+<!-- 1. hero -->
+<section class="hs" aria-roledescription="carousel" aria-label="운정에이스치과 소개">
+  <div class="hs-track">
+    <div class="hs-s hs-s1 on" role="group" aria-roledescription="slide" aria-label="1 / 3">
+      <img class="hs-bg" src="assets/hero-1.jpg" alt="구강악안면외과 · VIP 임플란트 클리닉 진료실 입구" style="--op:60% 50%;--opm:72% 50%">
+      <div class="wrap hs-c">
+        <div class="hs-t">
+          <span class="hs-chip">대학병원 과장 출신의 구강악안면외과 치과 전문의</span>
+          <h1 id="h-hero">믿고 찾는<em>운정 에이스치과</em></h1>
+          <p class="lede"><span class="t-pc">어려운 임플란트 수술은 전문성을 더하고<br>일반진료는 기본과 원칙에 충실합니다.</span><span class="t-m">어려운 사랑니 발치와 임플란트 수술<br>그리고 턱관절 진료는 전문성을 더하고<br>일반 진료는 기본과 원칙에 충실합니다.</span></p>
+          <p class="sm">임플란트 · 사랑니 · 턱관절부터 충치치료 · 잇몸치료 · 어르신틀니까지, <br class="pc-only">대학병원 과장 출신의 치과전문의 대표원장이 <br class="pc-only">진단부터 치료까지 꼼꼼히 진료합니다.</p>
+          <div class="go">
+            <a class="btn p" href="natural.html">자연치아 살리기 <span class="ar">→</span></a>
+            <a class="btn w" href="https://m.booking.naver.com/booking/16/bizes/1769851/items/8183547?area=bmp&amp;lang=ko&amp;map-search=1&amp;service-target=map-pc&amp;theme=place" target="_blank" rel="noopener">상담 · 진단 예약</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hs-s hs-s2" role="group" aria-roledescription="slide" aria-label="2 / 3" aria-hidden="true">
+      <img class="hs-bg" src="assets/hero-2.jpg" alt="수술 중인 유병길 대표원장" loading="lazy" style="--op:60% 18%;--opm:52% 50%">
+      <div class="wrap hs-c">
+        <div class="hs-t">
+          <span class="hs-chip">Unjeong Ace Dental Clinic</span>
+          <p class="hs-h">21년 임상경력,<em><span class="hs-big">풍부한</span> 수술 경험</em></p>
+          <p class="lede">어려운 임플란트 수술도<br>운정에이스치과는 가능합니다.</p>
+          <p class="sm"><span class="t-pc">잇몸뼈가 부족한 임플란트, 위쪽 어금니 뼈 높이가 모자랄 때 하는 상악동 거상술, <br class="pc-only">신경과 가까운 아래턱 임플란트, 다른 곳에서 실패한 임플란트 재수술까지<br>구강악안면외과 치과 전문의가 직접 수술합니다.</span><span class="t-m">잇몸뼈가 부족한 임플란트, 상악동 거상술,<br>신경과 가까운 임플란트, 임플란트 재수술까지<br>구강악안면외과 치과 전문의가 직접 수술합니다.</span></p>
+          <div class="go"><a class="btn p" href="implant.html">임플란트 진료 보기 <span class="ar">→</span></a><a class="btn w" href="wisdom.html">사랑니 발치 보기</a></div>
+        </div>
+      </div>
+    </div>
+    <div class="hs-s hs-s3" role="group" aria-roledescription="slide" aria-label="3 / 3" aria-hidden="true">
+      <img class="hs-bg" src="assets/hero-3.jpg" alt="환자를 진료하는 유병길 대표원장" loading="lazy" style="--op:50% 25%;--opm:40% 30%">
+      <div class="wrap hs-c">
+        <div class="hs-t">
+          <span class="hs-chip">운정에이스치과 개원 11주년 (since 2016)</span>
+          <p class="hs-h">실력으로 신뢰받는<em>평생 주치의</em></p>
+          <p class="lede">아이부터 부모님까지,<br>온 가족이 오래 다니는 치과</p>
+          <p class="sm">파주 운정 한자리에서 11년,<br class="m-only"> 운정에이스치과라면 믿고 맡기셔도 됩니다.</p>
+          <div class="go"><a class="btn p" href="doctor.html">의료진 소개 <span class="ar">→</span></a><a class="btn w" href="https://m.booking.naver.com/booking/16/bizes/1769851/items/8183547?area=bmp&amp;lang=ko&amp;map-search=1&amp;service-target=map-pc&amp;theme=place" target="_blank" rel="noopener">상담 · 진단 예약</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap hs-ui">
+    <div class="hs-dots" role="tablist" aria-label="슬라이드 선택">
+      <button type="button" role="tab" aria-selected="true" aria-label="1번 슬라이드"><i></i></button>
+      <button type="button" role="tab" aria-selected="false" aria-label="2번 슬라이드"><i></i></button>
+      <button type="button" role="tab" aria-selected="false" aria-label="3번 슬라이드"><i></i></button>
+    </div>
+    <span class="hs-num"><b>01</b> / 03</span>
+    <button type="button" class="hs-arr" data-d="-1" aria-label="이전 슬라이드">‹</button>
+    <button type="button" class="hs-arr" data-d="1" aria-label="다음 슬라이드">›</button>
+    <button type="button" class="hs-arr hs-pp" aria-label="자동 넘김 멈춤">❚❚</button>
+  </div>
+</section>
+<section class="cta cta-top" aria-label="상담 예약">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow" style="color:var(--gold)">Consultation</span>
+      <h2 style="margin-top:12px">큰 병원에 가라는 말을 들으셨나요?<br>먼저 전문의에게 정확하게 진단과 치료를 받아보세요</h2>
+      <p>대학병원 과장 출신의 구강악안면외과 치과 전문의가 직접 상담하고, 가능한 치료 방법을 자세하게 설명드립니다.</p>
+    </div>
+    <div class="act">
+      <a class="btn g" href="https://m.booking.naver.com/booking/16/bizes/1769851/items/8183547?area=bmp&amp;lang=ko&amp;map-search=1&amp;service-target=map-pc&amp;theme=place" target="_blank" rel="noopener">네이버로 상담 예약 <span class="ar">→</span></a>
+      <a class="tl" href="tel:031-945-7528">031-945-7528</a>
+    </div>
+  </div>
+</section>
+<section class="hs-now" aria-label="오늘 진료 안내">
+  <div class="wrap">
+    <div><small>지금</small><b data-status="short">진료시간 안내</b></div>
+    <div><small>수요일 야간</small><b>20:30</b></div>
+    <div><small>토요일 (점심 없음)</small><b>14:00</b></div>
+    <div class="ql"><a href="notice.html">공지사항</a><a href="fees.html">비급여 진료비</a><a href="location.html">오시는 길</a></div>
+  </div>
+</section>
+
+<!-- 휴대폰 전용: 원장 인사말 -->
+<section class="m-greet" aria-labelledby="h-greet">
+  <img class="mg-bg" src="assets/dr-greeting.jpg" alt="유병길 대표원장" loading="lazy">
+  <div class="mg-tx">
+    <span class="mg-q" aria-hidden="true">“</span>
+    <h2 id="h-greet" class="rv">안녕하세요.<br>운정에이스치과,<br>유병길 원장입니다.</h2>
+    <p class="rv">치과 치료에서 가장 중요한 건<br>바로 의료진의 노하우와 진정성입니다.</p>
+    <p class="rv">대학병원에서 구강외과 임플란트를 담당했던<br>풍부한 임상 경험과 노하우를 가진 의료진이<br>최선을 다해 진료하겠습니다.</p>
+    <p class="rv">또한 책임 있는 관리로<br>오래도록 편하고 만족하는 결과를 드리겠습니다.</p>
+  </div>
+</section>
+<!-- 2. key points -->
+<section class="kp" aria-labelledby="h-kp">
+  <div class="wrap">
+    <div class="sh"><h2 id="h-kp" class="eyebrow ey-big">Why Ace</h2></div>
+    <div class="g">
+      <div class="it"><span class="n">01</span>
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M17 8c-5 0-8 4-7 10 1 5 3 8 4 14 1 4 2 8 4 8s2-6 3-9c1-2 2-3 3-3s2 1 3 3c1 3 1 9 3 9s3-4 4-8c1-6 3-9 4-14 1-6-2-10-7-10-3 0-4 2-7 2s-4-2-7-2z"/><circle cx="36" cy="36" r="7"/><path d="M33 36h6M36 33v6"/></svg>
+        <h3>대학병원 과장 출신의 구강악안면외과 치과 전문의가<br>직접 수술합니다</h3><p>임플란트, 매복 사랑니, 뼈이식처럼 까다로운 수술을 대학병원 과장 출신의 보건복지부 인증 구강악안면외과 치과 전문의가 처음부터 끝까지 직접 진료합니다.</p></div>
+      <div class="it"><span class="n">02</span>
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="10" width="32" height="24" rx="1"/><path d="M8 28h32M20 40h8M24 34v6"/><path d="M16 22l5-5 4 4 7-7"/></svg>
+        <h3>CT로 확인하고<br>보철까지 한 원장이</h3><p>원내 CT로 잇몸뼈와 신경 위치를 확인하고 화면으로 함께 보며 설명드립니다. 우수보철의사인 원장이 씌우는 보철까지 직접 책임집니다.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. core treatments -->
+<section class="rows" aria-labelledby="h-rows">
+  <div class="wrap">
+    <div class="sh"><span class="eyebrow">Core Treatment</span><h2 id="h-rows">전문의가 직접 맡는 진료</h2><p>대학병원 과장 출신의 구강악안면외과 치과 전문의의 수술 경험이 가장 필요한 네 가지 진료입니다.</p></div>
+    <div class="row">
+      <div class="im"><img src="assets/clinic-chair.jpg" alt="운정에이스치과 진료실" width="640" height="481" loading="lazy"></div>
+      <div><span class="n">01 · 임플란트</span><p class="en">Implant</p><h3>잃어버린 치아,<br>다시 단단하게</h3>
+        <p>임플란트는 잇몸뼈 속 신경과 혈관, 뼈의 양을 정확히 읽어야 하는 수술입니다. 대학병원 임플란트 클리닉 수석전담의 출신 전문의가 CT로 계획하고 직접 심습니다.</p>
+        <ul class="dot"><li>잇몸뼈가 부족하면 뼈이식 · 상악동 거상술 함께 계획</li><li>당뇨 · 고혈압 등 지병과 드시는 약 먼저 확인</li><li>만 65세 이상 건강보험 임플란트 (평생 2개)</li></ul>
+        <a class="more" href="implant.html">임플란트 자세히 보기 →</a></div>
+    </div>
+    <div class="row">
+      <div class="im"><img src="assets/sign-omfs.jpg" alt="원내 구강악안면외과 안내판" width="640" height="367" loading="lazy"></div>
+      <div><span class="n">02 · 사랑니 발치</span><p class="en">Wisdom Tooth</p><h3>큰 병원에 가라던 사랑니도<br>먼저 상담하세요</h3>
+        <p>누워 있거나 뼈에 묻힌 매복 사랑니는 신경과의 거리를 정확히 확인해야 합니다. CT로 위치를 확인하고 대학병원 과장 출신의 구강악안면외과 치과 전문의가 직접 발치합니다.</p>
+        <ul class="dot"><li>발치 전 CT로 아래턱 신경 위치 확인</li><li>퇴근 후 수요일 20:30까지 진료</li></ul>
+        <a class="more" href="wisdom.html">사랑니 발치 자세히 보기 →</a></div>
+    </div>
+    <div class="row">
+      <div class="im"><img src="assets/room-chair.jpg" alt="원내 진료실" width="316" height="481" loading="lazy" style="object-position:center 60%"></div>
+      <div><span class="n">03 · 턱관절 치료</span><p class="en">TMJ</p><h3>턱 소리, 턱 통증<br>원인부터 찾습니다</h3>
+        <p>턱관절 질환은 턱을 다루는 구강악안면외과의 대표 진료 분야입니다. 습관, 교합, 관절 상태를 함께 살펴 무리하지 않고 단계적으로 치료합니다.</p>
+        <ul class="dot"><li>통증 · 소리 · 입 벌림 장애 검사와 영상 진단</li><li>약물 · 교합안정장치(스플린트) · 생활습관 교정</li></ul>
+        <a class="more" href="tmj.html">턱관절 치료 자세히 보기 →</a></div>
+    </div>
+    <div class="row">
+      <div class="im"><img src="assets/fac-room.jpg" alt="원내 진료실" width="640" height="481" loading="lazy"></div>
+      <div><span class="n">04 · 자연치아 살리기</span><p class="en">Save Your Tooth</p><h3>뽑기 전에,<br>살릴 방법부터</h3>
+        <p>수술을 잘하는 치과일수록 함부로 뽑지 않아야 합니다. 충치 치료와 신경치료로 내 치아를 최대한 오래 쓰는 방법을 먼저 찾습니다.</p>
+        <ul class="dot"><li>충치 크기에 맞춘 레진 · 인레이 · 크라운</li><li>신경치료 후 보철까지 한 원장이 진료</li></ul>
+        <a class="more" href="cavity.html">자연치아 살리기 자세히 보기 →</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. stats -->
+<section class="stats" aria-label="진료 환경">
+  <div class="wrap g">
+    <div><b>전문의</b><span>대학병원 과장 출신의 구강악안면외과 치과 전문의 직접 진료</span></div>
+    <div><b>CT</b><span>원내 촬영으로 바로 진단</span></div>
+    <div><b>20:30</b><span>수요일 야간진료</span></div>
+    <div><b>14:00</b><span>토요일 점심시간 없이</span></div>
+  </div>
+</section>
+
+<!-- 11. daily care + hours + location -->
+<section class="daily" aria-label="진료시간 및 오시는 길">
+  <div class="wrap">
+    <div class="hl">
+      <div class="bx" id="hours">
+        <span class="eyebrow">Hours</span><h3>언제 오면 되나요?</h3>
+        <ul class="hr">
+          <li data-d="wk"><b>월 · 화 · 목 · 금</b><span>09:30 – 18:30</span></li>
+          <li data-d="wed"><b>수요일 (오전 휴진)</b><span>14:00 – 20:30</span></li>
+          <li data-d="sat"><b>토요일 (점심 없음)</b><span>09:30 – 14:00</span></li>
+          <li><b>점심시간 (월화목금)</b><span>13:00 – 14:00</span></li>
+          <li data-d="off"><b>일요일 · 공휴일</b><span>휴진</span></li>
+        </ul>
+        <div class="btnrow"><a class="p" href="tel:031-945-7528">☏ 031-945-7528</a><a href="hours.html">진료시간 자세히</a></div>
+      </div>
+      <div class="bx locbg" id="map" role="group" aria-label="오시는 길 (배경: 병원 대기실 사진과 약도)">
+        <div class="lc">
+        <span class="eyebrow">Location</span><h3>오시는 길</h3>
+        <p class="addr">경기도 파주시 청암로 <span class="nw">17번길 43</span><br>베스트프라자 4층</p>
+        <ul class="dot lm"><li>운정 홈플러스 주차장 출구 맞은편</li><li>청암초등학교 근처 산내마을 6단지 옆</li></ul>
+        <div class="btnrow"><a class="nv" href="https://map.naver.com/p/entry/place/38519802" target="_blank" rel="noopener">네이버 지도</a><a href="location.html">오시는 길 자세히</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer id="ft">
+  <div class="wrap">
+    <p class="info"><span>운정에이스치과의원</span><span>대표원장 유병길</span><span>사업자등록번호 834-12-00385</span><span>경기 파주시 청암로17번길 43 405, 406호</span><span style="white-space:nowrap">이메일 <a href="mailto:pajuace@naver.com" style="color:inherit">pajuace@naver.com</a></span></p>
+    <p style="margin-top:6px">© 2026 운정에이스치과 All rights reserved.</p>
+  </div>
+</footer>
+<div class="float" aria-label="빠른 상담">
+  <a class="nv" href="https://m.booking.naver.com/booking/16/bizes/1769851/items/8183547?area=bmp&amp;lang=ko&amp;map-search=1&amp;service-target=map-pc&amp;theme=place" target="_blank" rel="noopener"><b>N</b>네이버 예약</a>
+  <a class="nv" href="https://map.naver.com/p/entry/place/38519802?c=15.00,0,0,0,dh&amp;placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202612090338%26locale%3Dko%26svcName%3Dmap_pcv5" target="_blank" rel="noopener"><b>N</b>오시는길 지도</a>
+  <a class="call" href="tel:031-945-7528"><i>☎</i><span><small>전화 상담</small><b>031-945-7528</b></span></a>
+</div>
+<nav class="mbar" aria-label="빠른 연결">
+  <a href="https://map.naver.com/p/entry/place/38519802?c=15.00,0,0,0,dh&amp;placePath=%2Fhome%3Ffrom%3Dmap%26fromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202612090338%26locale%3Dko%26svcName%3Dmap_pcv5" target="_blank" rel="noopener">오시는 길</a>
+  <a href="https://m.booking.naver.com/booking/16/bizes/1769851/items/8183547?area=bmp&amp;lang=ko&amp;map-search=1&amp;service-target=map-pc&amp;theme=place" target="_blank" rel="noopener">네이버 예약</a>
+  <a class="c" href="tel:031-945-7528">전화 상담</a>
+</nav>
+
+<script>var MENU = [ ["병원소개", "About Ace", [["운정에이스 특별함", "about.html"], ["의료진 소개", "doctor.html"], ["시설 둘러보기", "facility.html"]]], ["자연치아 살리기", "Natural Tooth", [["자연치아 살리기", "natural.html"]]], ["임플란트", "Implant", [["임플란트", "implant.html"]]], ["사랑니발치", "Wisdom Tooth", [["사랑니발치", "wisdom.html"]]], ["턱관절치료", "TMJ", [["턱관절치료", "tmj.html"]]], ["어르신틀니", "Denture", [["어르신틀니", "denture.html"]]], ["일반진료안내", "Treatment", [["충치치료", "cavity.html"], ["신경치료", "endo.html"], ["심미보철", "esthetic.html"], ["치아미백", "whitening.html"], ["치주치료", "perio.html"], ["소아치료", "kids.html"]]], ["안내", "Information", [["진료시간", "hours.html"], ["오시는 길", "location.html"], ["공지사항", "notice.html"], ["자주묻는질문", "faq.html"], ["비급여 진료비", "fees.html"]]] ] ;</script>
+<script>
+(function () {
+  var CUR = document.body.getAttribute('data-file') || 'index.html';
+  var CAT = document.body.getAttribute('data-cat') || '';
+  // ----- menus -----
+  var gnb = document.getElementById('gnb');
+  if (gnb) gnb.innerHTML = MENU.map(function (c) {
+    var items = c[2], one = items.length === 1;
+    return '<li' + (c[0] === CAT ? ' class="on"' : '') + '><a href="' + items[0][1] + '">' + c[0] + (one ? '' : ' <span class="cv">▾</span>') + '</a>' +
+      (one ? '' : '<ul>' + items.map(function (i) { return '<li><a' + (i[1] === CUR ? ' class="on"' : '') + ' href="' + i[1] + '">' + i[0] + '</a></li>'; }).join('') + '</ul>') + '</li>';
+  }).join('');
+  var mnav = document.getElementById('mnav');
+  if (mnav) mnav.innerHTML = MENU.map(function (c) { return '<a' + (c[0] === CAT ? ' class="on" aria-current="page"' : '') + ' href="' + c[2][0][1] + '">' + c[0] + '</a>'; }).join('');
+  var dnav = document.getElementById('dnav');
+  if (dnav) dnav.innerHTML = MENU.map(function (c) {
+    return '<details' + (c[0] === CAT ? ' open' : '') + '><summary>' + c[0] + '</summary><ul>' + c[2].map(function (i) { return '<li><a href="' + i[1] + '">' + i[0] + '</a></li>'; }).join('') + '</ul></details>';
+  }).join('');
+  var smap = document.getElementById('smap');
+  if (smap) smap.innerHTML = MENU.map(function (c) {
+    return '<div><h5>' + c[0] + '</h5>' + c[2].map(function (i) { return '<a href="' + i[1] + '">' + i[0] + '</a>'; }).join('') + '</div>';
+  }).join('');
+  // ----- drawer -----
+  var dr = document.getElementById('drawer');
+  function setDr(o) { dr.classList.toggle('open', o); dr.setAttribute('aria-hidden', o ? 'false' : 'true'); document.body.style.overflow = o ? 'hidden' : ''; }
+  var mb = document.getElementById('mbtn'), dx = document.getElementById('dx');
+  if (mb) mb.onclick = function () { setDr(true); };
+  if (dx) dx.onclick = function () { setDr(false); };
+  // ----- clinic status (KST) -----
+  var HOLI = ['2026-12-25', '2027-01-01'];
+  var d = new Date(Date.now() + (540 + new Date().getTimezoneOffset()) * 60000);
+  var day = d.getDay(), m = d.getHours() * 60 + d.getMinutes();
+  var ymd = d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
+  function hm(x) { return ('0' + Math.floor(x / 60)).slice(-2) + ':' + ('0' + x % 60).slice(-2); }
+  var st = { c: '', t: '' };
+  if (day === 0 || HOLI.indexOf(ymd) >= 0) st = { c: '', t: '오늘 휴진', s: '오늘 휴진' };
+  else {
+    var wed = day === 3;
+    var open = wed ? 840 : 570, close = wed ? 1230 : day === 6 ? 840 : 1110, lunch = day >= 1 && day <= 5 && !wed;
+    if (m < open) st = wed ? { c: '', t: '수요일 오전 휴진 · 14:00 시작', s: '수요일 오전 휴진' } : { c: '', t: '진료 전 · 09:30 시작', s: '진료 전' };
+    else if (lunch && m >= 780 && m < 840) st = { c: 'lunch', t: '점심시간 · 14:00 재개', s: '점심시간' };
+    else if (m < close) st = { c: 'on', t: '진료중 · ' + hm(close) + '까지', s: '진료중' };
+    else st = { c: '', t: '오늘 진료 종료', s: '진료 종료' };
+  }
+  document.querySelectorAll('.status, [data-status]').forEach(function (el) {
+    if (el.classList.contains('status')) {
+      el.className = 'status ' + st.c;
+      var sp = el.querySelector('span'), cut = st.t.indexOf(st.s) === 0 ? st.s.length : 0, b = document.createElement('b'), em = document.createElement('em');
+      b.textContent = cut ? st.s : st.t; em.textContent = cut ? st.t.slice(cut) : '';
+      sp.textContent = ''; sp.appendChild(b); sp.appendChild(em);
+    }
+    else el.textContent = el.getAttribute('data-status') === 'short' ? st.s.replace('수요일 ', '') : st.t;
+  });
+  var dk = (day === 0 || HOLI.indexOf(ymd) >= 0) ? 'off' : day === 3 ? 'wed' : day === 6 ? 'sat' : 'wk';
+  document.querySelectorAll('[data-d="' + dk + '"]').forEach(function (el) { el.classList.add('today'); });
+  // ----- popups -----
+  var pops = document.getElementById('pops');
+  if (pops) {
+    var shown = 0;
+    pops.querySelectorAll('.pop-body [data-until]').forEach(function (el) { if (ymd >= el.getAttribute('data-until')) el.hidden = true; });
+    pops.querySelectorAll('.pop').forEach(function (p) {
+      var until = p.getAttribute('data-until');
+      if (until && ymd >= until) return;
+      var k = 'pop-hide-' + p.id, t = 0;
+      try { t = +localStorage.getItem(k) || 0; } catch (e) {}
+      if (t > Date.now()) return;
+      p.hidden = false; shown++;
+      p.querySelector('.x').onclick = function () { p.hidden = true; if (!pops.querySelector('.pop:not([hidden])')) pops.hidden = true; };
+      p.querySelector('.today').onclick = function () { try { localStorage.setItem(k, Date.now() + 864e5); } catch (e) {} p.querySelector('.x').onclick(); };
+    });
+    pops.hidden = !shown;
+  }
+  // ----- symptom tabs -----
+  document.querySelectorAll('[data-tabs]').forEach(function (box) {
+    var bs = box.querySelectorAll('[role=tab]'), ps = box.querySelectorAll('[role=tabpanel]');
+    bs.forEach(function (b, i) {
+      b.onclick = function () {
+        bs.forEach(function (x, j) { x.setAttribute('aria-selected', i === j ? 'true' : 'false'); ps[j].hidden = i !== j; });
+      };
+    });
+  });
+  // ----- self check -----
+  var sc = document.getElementById('selfcheck');
+  if (sc) {
+    var out = sc.querySelector('.res');
+    sc.addEventListener('change', function () {
+      var n = sc.querySelectorAll('input:checked').length, msg;
+      if (n === 0) msg = '<b>체크한 항목이 없습니다.</b> 지금처럼 꾸준히 관리하시고 1년에 한 번 검진과 스케일링을 받아 주세요.';
+      else if (n <= 2) msg = '<b>' + n + '개 해당 · 관리가 필요해요.</b> 작은 신호일 때 확인하면 치료가 간단합니다. 가까운 시일에 검진을 받아 보세요.';
+      else if (n <= 5) msg = '<b>' + n + '개 해당 · 검진을 권합니다.</b> 충치나 잇몸 질환이 진행 중일 수 있습니다. 구강검진으로 상태를 확인해 보세요.';
+      else msg = '<b>' + n + '개 해당 · 빠른 진료를 권합니다.</b> 여러 신호가 함께 나타나고 있습니다. 미루지 말고 진료를 받아 주세요.';
+      out.innerHTML = msg; out.className = 'res lv' + (n === 0 ? 0 : n <= 2 ? 1 : n <= 5 ? 2 : 3);
+    });
+  }
+})();
+
+</script>
+<script>
+{
+  const hs=document.querySelector('.hs');
+  if(hs){
+    const S=[...hs.querySelectorAll('.hs-s')],D=[...hs.querySelectorAll('.hs-dots button')],num=hs.querySelector('.hs-num b'),pp=hs.querySelector('.hs-pp');
+    const DUR=6000,rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let cur=0,timer=null,paused=rm,hover=false;
+    hs.style.setProperty('--hsd',DUR/1000+'s');
+    const show=n=>{cur=(n+S.length)%S.length;S.forEach((s,i)=>{s.classList.toggle('on',i===cur);s.setAttribute('aria-hidden',i===cur?'false':'true');s.querySelectorAll('a,button').forEach(a=>a.tabIndex=i===cur?0:-1)});D.forEach((d,i)=>{d.setAttribute('aria-selected',i===cur?'true':'false');const b=d.querySelector('i');b.replaceWith(b.cloneNode())});if(num)num.textContent=String(cur+1).padStart(2,'0');arm()};
+    const arm=()=>{clearTimeout(timer);hs.classList.toggle('paused',paused||hover);if(!paused&&!hover)timer=setTimeout(()=>show(cur+1),DUR)};
+    D.forEach((d,i)=>d.addEventListener('click',()=>show(i)));
+    hs.querySelectorAll('.hs-arr[data-d]').forEach(b=>b.addEventListener('click',()=>show(cur+ +b.dataset.d)));
+    pp.addEventListener('click',()=>{paused=!paused;pp.textContent=paused?'▶':'❚❚';pp.setAttribute('aria-label',paused?'자동 넘김 시작':'자동 넘김 멈춤');arm()});
+    if(rm){pp.textContent='▶';pp.setAttribute('aria-label','자동 넘김 시작')}
+    if(matchMedia('(hover: hover)').matches){hs.addEventListener('mouseenter',()=>{hover=true;arm()});hs.addEventListener('mouseleave',()=>{hover=false;arm()})}
+    hs.addEventListener('focusin',()=>{hover=true;arm()});hs.addEventListener('focusout',()=>{hover=false;arm()});
+    hs.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+    let x0=null;hs.addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});
+    hs.addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>45)show(cur+(dx<0?1:-1));x0=null});
+    show(0);
+  }
+}
+</script>
+<script>
+(function(){var els=document.querySelectorAll('.m-greet .rv');if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.2});els.forEach(function(e){io.observe(e)})})();
+</script></body>
+</html>
